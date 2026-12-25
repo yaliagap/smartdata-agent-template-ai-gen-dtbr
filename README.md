@@ -21,6 +21,7 @@ Con esta plantilla construyes, para el reto que te asignaron, un agente que resp
 |---|---|---|
 | `databricks.yml` y `resources/` | El bundle: jobs, pipeline y App definidos como código | Tú |
 | `src/ingesta/` | Parseo, limpieza, chunks e índice de búsqueda | Viene lista: solo configúrala |
+| `tests/` | Pruebas de la lógica de `src/`, que corren sin Databricks | Viene con las de la ingesta; suma las tuyas |
 | `src/agente/` | El agente, su configuración y sus herramientas | Tú |
 | `src/evaluacion/` | Tus scorers: reglas de código, Guidelines y jueces LLM | Tú |
 | `app/` | La interfaz de chat (Databricks App) | Tú, con la UI que prefieras |
@@ -40,6 +41,31 @@ Con esta plantilla construyes, para el reto que te asignaron, un agente que resp
 | `03_despliegue` | Registra el agente en Unity Catalog y lo despliega en un endpoint |
 | `04_evaluacion` | Crea el dataset de evaluación y corre los scorers |
 | `99_limpieza` | Borra lo que creaste para liberar las cuotas de Free Edition |
+
+## 🧭 La ingesta (ya viene lista)
+
+El job `ingesta_documentos` hace lo que viste en las sesiones 8 a 10, en cinco tareas:
+
+| Tarea | Qué hace | Tabla que deja |
+|---|---|---|
+| `preparar` | Crea el esquema y el volumen, y copia `datos/proyecto/documentos/` | — |
+| `bronze` | Lee cada PDF con pypdf y, si está disponible, con `ai_parse_document` | `documentos_bronze` |
+| `silver` | Convierte cada documento en Markdown limpio, con sus secciones | `documentos_silver` |
+| `gold` | Corta por sección y antepone `[documento › sección]` a cada chunk | `documentos_chunks_gold` |
+| `indice` | Crea el índice gestionado de AI Search o lo sincroniza | `documentos_chunks_indice` |
+
+Para usarla:
+
+1. Pon tus PDF en `datos/proyecto/documentos/`.
+2. Completa los `TODO` de `databricks.yml`: catálogo y endpoint de AI Search.
+3. Despliega el bundle y corre el job `ingesta_documentos`.
+
+La lógica vive en `src/ingesta/transformaciones.py` y tiene pruebas en `tests/`. Para correrlas en tu computadora:
+
+```bash
+pip install pytest langchain-text-splitters==1.2.0
+pytest tests/
+```
 
 ## 🧭 Cómo desplegar
 
