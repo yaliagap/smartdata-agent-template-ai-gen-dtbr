@@ -1,0 +1,25 @@
+reclamo_id,tracking,cliente_id,fecha_reclamo,tipo,estado,monto_compensacion,canal
+RC-00001,RS-100165,C-0002,2027-01-21,retraso,resuelto,14.0,agencia
+RC-00002,RS-100189,C-0015,2027-01-12,retraso,resuelto,22.0,agencia
+RC-00003,RS-100202,C-0008,2027-01-15,retraso,resuelto,20.0,agencia
+RC-00004,RS-100203,C-0062,2027-01-08,retraso,en_evaluacion,29.0,agencia
+RC-00005,RS-100235,C-0018,2027-01-16,daño,en_evaluacion,,agencia
+RC-00006,RS-100236,C-0017,2027-01-21,daño,en_evaluacion,,agencia
+RC-00007,RS-100238,C-0013,2027-01-16,retraso,resuelto,12.0,agencia
+RC-00008,RS-100248,C-0057,2027-01-22,retraso,resuelto,66.0,agencia
+RC-00009,RS-100272,C-0002,2027-01-21,retraso,en_evaluacion,32.0,central telefónica
+RC-00010,RS-100275,C-0064,2027-01-21,retraso,resuelto,94.0,web
+RC-00011,RS-100278,C-0058,2027-01-21,retraso,resuelto,37.0,central telefónica
+RC-00012,RS-100293,C-0032,2027-01-20,retraso,en_evaluacion,8.0,agencia
+RC-00013,RS-100300,C-0047,2027-01-22,retraso,resuelto,36.0,central telefónica
+RC-00014,RS-100301,C-0046,2027-01-19,retraso,en_evaluacion,80.0,central telefónica
+RC-00015,RS-100314,C-0022,2027-01-15,retraso,resuelto,20.0,central telefónica
+RC-00016,RS-100320,C-0023,2027-01-19,retraso,resuelto,74.0,agencia
+RC-00017,RS-100346,C-0010,2027-01-22,retraso,en_evaluacion,18.0,central telefónica
+RC-00018,RS-100354,C-0035,2027-01-16,retraso,en_evaluacion,8.25,central telefónica
+RC-00019,RS-100359,C-0017,2027-01-16,retraso,en_evaluacion,27.0,web
+RC-00020,RS-100363,C-0044,2027-01-09,daño,en_evaluacion,,central telefónica
+RC-00021,RS-100377,C-0007,2027-01-19,daño,en_evaluacion,,web
+RC-00022,RS-100393,C-0007,2027-01-09,daño,en_evaluacion,,web
+RC-00023,RS-100398,C-0007,2027-01-19,retraso,resuelto,7.0,web
+RC-00024,RS-100406,C-0019,2027-01-22,retraso,resuelto,52.0,agencia

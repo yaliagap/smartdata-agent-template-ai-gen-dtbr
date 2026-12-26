@@ -11,7 +11,7 @@ resources:
         - name: volumen
           default: ${var.volumen}
         - name: carpeta_documentos
-          default: ${workspace.file_path}/datos/proyecto/documentos
+          default: ${workspace.file_path}/${var.carpeta_datos}/documentos
         - name: parser
           default: ${var.parser}
         - name: tamano_chunk

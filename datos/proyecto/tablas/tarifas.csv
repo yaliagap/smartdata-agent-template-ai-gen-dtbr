@@ -1,0 +1,9 @@
+servicio,zona,precio_primer_kg,precio_kg_adicional,plazo_dias_habiles
+Estándar,Local,10.0,2.0,1
+Estándar,Regional,15.0,3.0,2
+Estándar,Nacional,20.0,4.0,4
+Estándar,Extremo,32.0,7.0,6
+Express,Local,16.0,3.0,1
+Express,Regional,24.0,5.0,1
+Express,Nacional,32.0,6.0,2
+Express,Extremo,48.0,10.0,3

@@ -1,0 +1,13 @@
+agencia_id,nombre,ciudad,macro_region,direccion,horario
+AG-LIM-01,Lima Cercado,Lima,Centro,Av. Nicolás de Piérola 1120,Lunes a viernes 8:00–19:00 · Sábados 9:00–13:00
+AG-LIM-02,Lima Norte,Lima,Centro,Av. Alfredo Mendiola 3540,Lunes a viernes 8:00–19:00 · Sábados 9:00–13:00
+AG-ICA-01,Ica Centro,Ica,Centro,Av. San Martín 455,Lunes a viernes 8:00–19:00 · Sábados 9:00–13:00
+AG-HYO-01,Huancayo,Huancayo,Centro,Jr. Real 870,Lunes a viernes 8:00–19:00 · Sábados 9:00–13:00
+AG-TRU-01,Trujillo,Trujillo,Norte,Av. España 1650,Lunes a viernes 8:00–19:00 · Sábados 9:00–13:00
+AG-CIX-01,Chiclayo,Chiclayo,Norte,Av. Balta 1025,Lunes a viernes 8:00–19:00 · Sábados 9:00–13:00
+AG-PIU-01,Piura,Piura,Norte,Av. Grau 980,Lunes a viernes 8:00–19:00 · Sábados 9:00–13:00
+AG-AQP-01,Arequipa,Arequipa,Sur,Calle Mercaderes 312,Lunes a viernes 8:00–19:00 · Sábados 9:00–13:00
+AG-TCQ-01,Tacna,Tacna,Sur,Av. Bolognesi 640,Lunes a viernes 8:00–19:00 · Sábados 9:00–13:00
+AG-CUS-01,Cusco,Cusco,Sur andino,Av. El Sol 815,Lunes a viernes 8:00–19:00 · Sábados 9:00–13:00
+AG-PUN-01,Puno,Puno,Sur andino,Jr. Lima 520,Lunes a viernes 8:00–19:00 · Sábados 9:00–13:00
+AG-IQT-01,Iquitos,Iquitos,Oriente,Jr. Próspero 410,Lunes a viernes 8:00–19:00 · Sábados 9:00–13:00

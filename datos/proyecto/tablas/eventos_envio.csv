@@ -1,0 +1,1565 @@
+evento_id,tracking,fecha_hora,agencia_id,tipo_evento,detalle
+EV-000001,RS-100101,2027-01-13 10:23,AG-ICA-01,admision,Envío admitido en agencia
+EV-000002,RS-100101,2027-01-13 20:00,AG-ICA-01,salida,Sale hacia la agencia de destino
+EV-000003,RS-100101,2027-01-18 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-000004,RS-100101,2027-01-19 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-000005,RS-100101,2027-01-19 13:51,AG-AQP-01,entrega,Entregado al destinatario
+EV-000006,RS-100102,2027-01-19 10:04,AG-CIX-01,admision,Envío admitido en agencia
+EV-000007,RS-100102,2027-01-19 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-000008,RS-100103,2027-01-14 10:57,AG-LIM-01,admision,Envío admitido en agencia
+EV-000009,RS-100103,2027-01-14 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000010,RS-100103,2027-01-17 07:00,AG-PIU-01,llegada,Llega a la agencia de destino
+EV-000011,RS-100103,2027-01-18 09:00,AG-PIU-01,en_reparto,Sale a reparto
+EV-000012,RS-100103,2027-01-18 14:59,AG-PIU-01,entrega,Entregado al destinatario
+EV-000013,RS-100104,2027-01-11 10:21,AG-LIM-01,admision,Envío admitido en agencia
+EV-000014,RS-100104,2027-01-11 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000015,RS-100104,2027-01-12 07:00,AG-HYO-01,llegada,Llega a la agencia de destino
+EV-000016,RS-100104,2027-01-12 09:00,AG-HYO-01,en_reparto,Sale a reparto
+EV-000017,RS-100104,2027-01-12 16:58,AG-HYO-01,entrega,Entregado al destinatario
+EV-000018,RS-100105,2027-01-11 10:15,AG-AQP-01,admision,Envío admitido en agencia
+EV-000019,RS-100105,2027-01-11 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000020,RS-100105,2027-01-12 07:00,AG-TRU-01,llegada,Llega a la agencia de destino
+EV-000021,RS-100105,2027-01-13 09:00,AG-TRU-01,en_reparto,Sale a reparto
+EV-000022,RS-100105,2027-01-13 12:04,AG-TRU-01,entrega,Entregado al destinatario
+EV-000023,RS-100106,2027-01-21 10:15,AG-HYO-01,admision,Envío admitido en agencia
+EV-000024,RS-100106,2027-01-21 20:00,AG-HYO-01,salida,Sale hacia la agencia de destino
+EV-000025,RS-100107,2027-01-11 10:53,AG-CUS-01,admision,Envío admitido en agencia
+EV-000026,RS-100107,2027-01-11 20:00,AG-CUS-01,salida,Sale hacia la agencia de destino
+EV-000027,RS-100107,2027-01-14 07:00,AG-TRU-01,llegada,Llega a la agencia de destino
+EV-000028,RS-100107,2027-01-15 09:00,AG-TRU-01,en_reparto,Sale a reparto
+EV-000029,RS-100107,2027-01-15 13:30,AG-TRU-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000030,RS-100107,2027-01-18 09:00,AG-TRU-01,en_reparto,Sale a reparto
+EV-000031,RS-100107,2027-01-18 13:30,AG-TRU-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000032,RS-100107,2027-01-18 18:00,AG-TRU-01,custodia,En custodia en agencia por 7 días calendario: espera retiro
+EV-000033,RS-100108,2027-01-06 10:09,AG-LIM-01,admision,Envío admitido en agencia
+EV-000034,RS-100108,2027-01-06 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000035,RS-100108,2027-01-11 07:00,AG-PIU-01,llegada,Llega a la agencia de destino
+EV-000036,RS-100108,2027-01-12 09:00,AG-PIU-01,en_reparto,Sale a reparto
+EV-000037,RS-100108,2027-01-12 13:22,AG-PIU-01,entrega,Entregado al destinatario
+EV-000038,RS-100109,2027-01-18 10:24,AG-LIM-01,admision,Envío admitido en agencia
+EV-000039,RS-100109,2027-01-18 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000040,RS-100109,2027-01-19 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000041,RS-100109,2027-01-19 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000042,RS-100109,2027-01-19 13:59,AG-LIM-01,entrega,Entregado al destinatario
+EV-000043,RS-100110,2027-01-15 10:06,AG-LIM-01,admision,Envío admitido en agencia
+EV-000044,RS-100110,2027-01-15 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000045,RS-100110,2027-01-18 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000046,RS-100110,2027-01-18 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000047,RS-100110,2027-01-18 15:31,AG-LIM-01,entrega,Entregado al destinatario
+EV-000048,RS-100111,2027-01-15 10:54,AG-TRU-01,admision,Envío admitido en agencia
+EV-000049,RS-100111,2027-01-15 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000050,RS-100111,2027-01-18 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-000051,RS-100111,2027-01-19 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-000052,RS-100111,2027-01-19 15:34,AG-AQP-01,entrega,Entregado al destinatario
+EV-000053,RS-100112,2027-01-12 10:36,AG-TRU-01,admision,Envío admitido en agencia
+EV-000054,RS-100112,2027-01-12 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000055,RS-100112,2027-01-13 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000056,RS-100112,2027-01-14 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000057,RS-100112,2027-01-14 15:57,AG-LIM-02,entrega,Entregado al destinatario
+EV-000058,RS-100113,2027-01-11 10:49,AG-CIX-01,admision,Envío admitido en agencia
+EV-000059,RS-100113,2027-01-11 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-000060,RS-100113,2027-01-12 07:00,AG-TRU-01,llegada,Llega a la agencia de destino
+EV-000061,RS-100113,2027-01-12 09:00,AG-TRU-01,en_reparto,Sale a reparto
+EV-000062,RS-100113,2027-01-12 15:39,AG-TRU-01,entrega,Entregado al destinatario
+EV-000063,RS-100114,2027-01-21 10:53,AG-PIU-01,admision,Envío admitido en agencia
+EV-000064,RS-100114,2027-01-21 20:00,AG-PIU-01,salida,Sale hacia la agencia de destino
+EV-000065,RS-100115,2027-01-21 10:35,AG-AQP-01,admision,Envío admitido en agencia
+EV-000066,RS-100115,2027-01-21 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000067,RS-100116,2027-01-14 10:16,AG-CIX-01,admision,Envío admitido en agencia
+EV-000068,RS-100116,2027-01-14 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-000069,RS-100116,2027-01-17 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000070,RS-100116,2027-01-18 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000071,RS-100116,2027-01-18 16:45,AG-LIM-01,entrega,Entregado al destinatario
+EV-000072,RS-100117,2027-01-18 10:56,AG-HYO-01,admision,Envío admitido en agencia
+EV-000073,RS-100117,2027-01-18 20:00,AG-HYO-01,salida,Sale hacia la agencia de destino
+EV-000074,RS-100117,2027-01-19 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000075,RS-100117,2027-01-20 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000076,RS-100117,2027-01-20 14:28,AG-LIM-02,entrega,Entregado al destinatario
+EV-000077,RS-100118,2027-01-05 10:29,AG-PIU-01,admision,Envío admitido en agencia
+EV-000078,RS-100118,2027-01-05 20:00,AG-PIU-01,salida,Sale hacia la agencia de destino
+EV-000079,RS-100118,2027-01-06 07:00,AG-PIU-01,llegada,Llega a la agencia de destino
+EV-000080,RS-100118,2027-01-06 09:00,AG-PIU-01,en_reparto,Sale a reparto
+EV-000081,RS-100118,2027-01-06 15:27,AG-PIU-01,entrega,Entregado al destinatario
+EV-000082,RS-100119,2027-01-11 10:42,AG-AQP-01,admision,Envío admitido en agencia
+EV-000083,RS-100119,2027-01-11 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000084,RS-100119,2027-01-14 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000085,RS-100119,2027-01-15 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000086,RS-100119,2027-01-15 16:42,AG-LIM-02,entrega,Entregado al destinatario
+EV-000087,RS-100120,2027-01-11 10:15,AG-TRU-01,admision,Envío admitido en agencia
+EV-000088,RS-100120,2027-01-11 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000089,RS-100120,2027-01-14 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000090,RS-100120,2027-01-15 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000091,RS-100120,2027-01-15 13:30,AG-LIM-02,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000092,RS-100120,2027-01-18 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000093,RS-100120,2027-01-18 13:30,AG-LIM-02,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000094,RS-100120,2027-01-18 18:00,AG-LIM-02,custodia,En custodia en agencia por 7 días calendario: espera retiro
+EV-000095,RS-100121,2027-01-05 10:03,AG-CIX-01,admision,Envío admitido en agencia
+EV-000096,RS-100121,2027-01-05 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-000097,RS-100121,2027-01-06 07:00,AG-TRU-01,llegada,Llega a la agencia de destino
+EV-000098,RS-100121,2027-01-07 09:00,AG-TRU-01,en_reparto,Sale a reparto
+EV-000099,RS-100121,2027-01-07 17:33,AG-TRU-01,entrega,Entregado al destinatario
+EV-000100,RS-100122,2027-01-12 10:08,AG-LIM-02,admision,Envío admitido en agencia
+EV-000101,RS-100122,2027-01-12 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000102,RS-100122,2027-01-13 07:00,AG-ICA-01,llegada,Llega a la agencia de destino
+EV-000103,RS-100122,2027-01-14 09:00,AG-ICA-01,en_reparto,Sale a reparto
+EV-000104,RS-100122,2027-01-14 13:10,AG-ICA-01,entrega,Entregado al destinatario
+EV-000105,RS-100123,2027-01-19 10:22,AG-LIM-01,admision,Envío admitido en agencia
+EV-000106,RS-100123,2027-01-19 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000107,RS-100123,2027-01-20 07:00,AG-HYO-01,llegada,Llega a la agencia de destino
+EV-000108,RS-100123,2027-01-21 09:00,AG-HYO-01,en_reparto,Sale a reparto
+EV-000109,RS-100123,2027-01-21 11:04,AG-HYO-01,entrega,Entregado al destinatario
+EV-000110,RS-100124,2027-01-18 10:27,AG-LIM-01,admision,Envío admitido en agencia
+EV-000111,RS-100124,2027-01-18 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000112,RS-100124,2027-01-21 07:00,AG-CIX-01,llegada,Llega a la agencia de destino
+EV-000113,RS-100124,2027-01-22 09:00,AG-CIX-01,en_reparto,Sale a reparto
+EV-000114,RS-100124,2027-01-22 14:39,AG-CIX-01,entrega,Entregado al destinatario
+EV-000115,RS-100125,2027-01-18 10:25,AG-TRU-01,admision,Envío admitido en agencia
+EV-000116,RS-100125,2027-01-18 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000117,RS-100125,2027-01-21 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000118,RS-100125,2027-01-22 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000119,RS-100125,2027-01-22 15:41,AG-LIM-01,entrega,Entregado al destinatario
+EV-000120,RS-100126,2027-01-13 10:18,AG-TRU-01,admision,Envío admitido en agencia
+EV-000121,RS-100126,2027-01-13 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000122,RS-100126,2027-01-18 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000123,RS-100126,2027-01-19 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000124,RS-100126,2027-01-19 13:30,AG-LIM-02,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000125,RS-100126,2027-01-20 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000126,RS-100126,2027-01-20 13:30,AG-LIM-02,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000127,RS-100127,2027-01-13 10:41,AG-CIX-01,admision,Envío admitido en agencia
+EV-000128,RS-100127,2027-01-13 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-000129,RS-100127,2027-01-14 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000130,RS-100127,2027-01-15 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000131,RS-100127,2027-01-15 11:40,AG-LIM-02,entrega,Entregado al destinatario
+EV-000132,RS-100128,2027-01-07 10:54,AG-LIM-01,admision,Envío admitido en agencia
+EV-000133,RS-100128,2027-01-07 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000134,RS-100128,2027-01-12 07:00,AG-CIX-01,llegada,Llega a la agencia de destino
+EV-000135,RS-100128,2027-01-13 09:00,AG-CIX-01,en_reparto,Sale a reparto
+EV-000136,RS-100128,2027-01-13 13:30,AG-CIX-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000137,RS-100128,2027-01-14 09:00,AG-CIX-01,en_reparto,Sale a reparto
+EV-000138,RS-100128,2027-01-14 13:30,AG-CIX-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000139,RS-100128,2027-01-14 18:00,AG-CIX-01,custodia,En custodia en agencia por 7 días calendario: espera retiro
+EV-000140,RS-100129,2027-01-08 10:49,AG-HYO-01,admision,Envío admitido en agencia
+EV-000141,RS-100129,2027-01-08 20:00,AG-HYO-01,salida,Sale hacia la agencia de destino
+EV-000142,RS-100129,2027-01-11 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000143,RS-100129,2027-01-12 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000144,RS-100130,2027-01-12 10:33,AG-TRU-01,admision,Envío admitido en agencia
+EV-000145,RS-100130,2027-01-12 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000146,RS-100130,2027-01-13 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000147,RS-100130,2027-01-20 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000148,RS-100130,2027-01-20 15:58,AG-LIM-01,entrega,Entregado al destinatario
+EV-000149,RS-100131,2027-01-21 10:06,AG-AQP-01,admision,Envío admitido en agencia
+EV-000150,RS-100131,2027-01-21 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000151,RS-100132,2027-01-06 10:55,AG-HYO-01,admision,Envío admitido en agencia
+EV-000152,RS-100132,2027-01-06 20:00,AG-HYO-01,salida,Sale hacia la agencia de destino
+EV-000153,RS-100132,2027-01-07 07:00,AG-HYO-01,llegada,Llega a la agencia de destino
+EV-000154,RS-100132,2027-01-07 09:00,AG-HYO-01,en_reparto,Sale a reparto
+EV-000155,RS-100132,2027-01-07 15:26,AG-HYO-01,entrega,Entregado al destinatario
+EV-000156,RS-100133,2027-01-19 10:38,AG-LIM-01,admision,Envío admitido en agencia
+EV-000157,RS-100133,2027-01-19 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000158,RS-100134,2027-01-13 10:38,AG-CIX-01,admision,Envío admitido en agencia
+EV-000159,RS-100134,2027-01-13 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-000160,RS-100134,2027-01-14 07:00,AG-ICA-01,llegada,Llega a la agencia de destino
+EV-000161,RS-100134,2027-01-15 09:00,AG-ICA-01,en_reparto,Sale a reparto
+EV-000162,RS-100134,2027-01-15 14:31,AG-ICA-01,entrega,Entregado al destinatario
+EV-000163,RS-100135,2027-01-20 10:21,AG-CIX-01,admision,Envío admitido en agencia
+EV-000164,RS-100135,2027-01-20 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-000165,RS-100136,2027-01-04 10:17,AG-CIX-01,admision,Envío admitido en agencia
+EV-000166,RS-100136,2027-01-04 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-000167,RS-100136,2027-01-05 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-000168,RS-100136,2027-01-06 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-000169,RS-100136,2027-01-06 13:23,AG-AQP-01,entrega,Entregado al destinatario
+EV-000170,RS-100137,2027-01-13 10:52,AG-ICA-01,admision,Envío admitido en agencia
+EV-000171,RS-100137,2027-01-13 20:00,AG-ICA-01,salida,Sale hacia la agencia de destino
+EV-000172,RS-100137,2027-01-14 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000173,RS-100137,2027-01-15 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000174,RS-100137,2027-01-15 13:30,AG-LIM-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000175,RS-100137,2027-01-18 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000176,RS-100137,2027-01-18 13:30,AG-LIM-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000177,RS-100137,2027-01-18 18:00,AG-LIM-01,custodia,En custodia en agencia por 7 días calendario: espera retiro
+EV-000178,RS-100138,2027-01-11 10:37,AG-CUS-01,admision,Envío admitido en agencia
+EV-000179,RS-100138,2027-01-11 20:00,AG-CUS-01,salida,Sale hacia la agencia de destino
+EV-000180,RS-100138,2027-01-12 07:00,AG-CUS-01,llegada,Llega a la agencia de destino
+EV-000181,RS-100138,2027-01-12 09:00,AG-CUS-01,en_reparto,Sale a reparto
+EV-000182,RS-100138,2027-01-12 15:11,AG-CUS-01,entrega,Entregado al destinatario
+EV-000183,RS-100139,2027-01-05 10:02,AG-CUS-01,admision,Envío admitido en agencia
+EV-000184,RS-100139,2027-01-05 20:00,AG-CUS-01,salida,Sale hacia la agencia de destino
+EV-000185,RS-100139,2027-01-06 07:00,AG-TCQ-01,llegada,Llega a la agencia de destino
+EV-000186,RS-100139,2027-01-07 09:00,AG-TCQ-01,en_reparto,Sale a reparto
+EV-000187,RS-100139,2027-01-07 11:51,AG-TCQ-01,entrega,Entregado al destinatario
+EV-000188,RS-100140,2027-01-11 10:01,AG-ICA-01,admision,Envío admitido en agencia
+EV-000189,RS-100140,2027-01-11 20:00,AG-ICA-01,salida,Sale hacia la agencia de destino
+EV-000190,RS-100140,2027-01-13 07:00,AG-IQT-01,llegada,Llega a la agencia de destino
+EV-000191,RS-100140,2027-01-14 09:00,AG-IQT-01,en_reparto,Sale a reparto
+EV-000192,RS-100140,2027-01-14 16:14,AG-IQT-01,entrega,Entregado al destinatario
+EV-000193,RS-100141,2027-01-18 10:00,AG-CIX-01,admision,Envío admitido en agencia
+EV-000194,RS-100141,2027-01-18 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-000195,RS-100141,2027-01-21 07:00,AG-CUS-01,llegada,Llega a la agencia de destino
+EV-000196,RS-100141,2027-01-22 09:00,AG-CUS-01,en_reparto,Sale a reparto
+EV-000197,RS-100141,2027-01-22 13:50,AG-CUS-01,entrega,Entregado al destinatario
+EV-000198,RS-100142,2027-01-12 10:07,AG-HYO-01,admision,Envío admitido en agencia
+EV-000199,RS-100142,2027-01-12 20:00,AG-HYO-01,salida,Sale hacia la agencia de destino
+EV-000200,RS-100142,2027-01-17 07:00,AG-TCQ-01,llegada,Llega a la agencia de destino
+EV-000201,RS-100142,2027-01-19 09:00,AG-TCQ-01,en_reparto,Sale a reparto
+EV-000202,RS-100142,2027-01-19 15:46,AG-TCQ-01,entrega,Entregado al destinatario
+EV-000203,RS-100143,2027-01-06 10:48,AG-CUS-01,admision,Envío admitido en agencia
+EV-000204,RS-100143,2027-01-06 20:00,AG-CUS-01,salida,Sale hacia la agencia de destino
+EV-000205,RS-100143,2027-01-11 07:00,AG-TCQ-01,llegada,Llega a la agencia de destino
+EV-000206,RS-100143,2027-01-12 09:00,AG-TCQ-01,en_reparto,Sale a reparto
+EV-000207,RS-100143,2027-01-12 13:56,AG-TCQ-01,entrega,Entregado al destinatario
+EV-000208,RS-100144,2027-01-18 10:30,AG-LIM-02,admision,Envío admitido en agencia
+EV-000209,RS-100144,2027-01-18 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000210,RS-100144,2027-01-19 07:00,AG-CIX-01,llegada,Llega a la agencia de destino
+EV-000211,RS-100144,2027-01-20 09:00,AG-CIX-01,en_reparto,Sale a reparto
+EV-000212,RS-100144,2027-01-20 12:28,AG-CIX-01,entrega,Entregado al destinatario
+EV-000213,RS-100145,2027-01-08 10:53,AG-TRU-01,admision,Envío admitido en agencia
+EV-000214,RS-100145,2027-01-08 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000215,RS-100145,2027-01-11 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-000216,RS-100145,2027-01-12 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-000217,RS-100145,2027-01-12 17:01,AG-AQP-01,entrega,Entregado al destinatario
+EV-000218,RS-100146,2027-01-21 10:30,AG-AQP-01,admision,Envío admitido en agencia
+EV-000219,RS-100146,2027-01-21 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000220,RS-100147,2027-01-11 10:05,AG-LIM-02,admision,Envío admitido en agencia
+EV-000221,RS-100147,2027-01-11 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000222,RS-100147,2027-01-14 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-000223,RS-100147,2027-01-15 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-000224,RS-100147,2027-01-15 11:33,AG-AQP-01,entrega,Entregado al destinatario
+EV-000225,RS-100148,2027-01-13 10:45,AG-ICA-01,admision,Envío admitido en agencia
+EV-000226,RS-100148,2027-01-13 20:00,AG-ICA-01,salida,Sale hacia la agencia de destino
+EV-000227,RS-100148,2027-01-14 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000228,RS-100148,2027-01-15 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000229,RS-100148,2027-01-15 13:30,AG-LIM-02,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000230,RS-100148,2027-01-18 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000231,RS-100148,2027-01-18 15:32,AG-LIM-02,entrega,Entregado al destinatario
+EV-000232,RS-100149,2027-01-19 10:44,AG-TRU-01,admision,Envío admitido en agencia
+EV-000233,RS-100149,2027-01-19 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000234,RS-100149,2027-01-20 07:00,AG-ICA-01,llegada,Llega a la agencia de destino
+EV-000235,RS-100149,2027-01-21 09:00,AG-ICA-01,en_reparto,Sale a reparto
+EV-000236,RS-100149,2027-01-21 15:21,AG-ICA-01,entrega,Entregado al destinatario
+EV-000237,RS-100150,2027-01-07 10:46,AG-TRU-01,admision,Envío admitido en agencia
+EV-000238,RS-100150,2027-01-07 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000239,RS-100150,2027-01-10 07:00,AG-CIX-01,llegada,Llega a la agencia de destino
+EV-000240,RS-100150,2027-01-11 09:00,AG-CIX-01,en_reparto,Sale a reparto
+EV-000241,RS-100150,2027-01-11 16:43,AG-CIX-01,entrega,Entregado al destinatario
+EV-000242,RS-100151,2027-01-11 10:58,AG-AQP-01,admision,Envío admitido en agencia
+EV-000243,RS-100151,2027-01-11 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000244,RS-100151,2027-01-14 07:00,AG-PUN-01,llegada,Llega a la agencia de destino
+EV-000245,RS-100151,2027-01-21 09:00,AG-PUN-01,en_reparto,Sale a reparto
+EV-000246,RS-100151,2027-01-21 14:58,AG-PUN-01,entrega,Entregado al destinatario
+EV-000247,RS-100152,2027-01-05 10:42,AG-LIM-01,admision,Envío admitido en agencia
+EV-000248,RS-100152,2027-01-05 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000249,RS-100152,2027-01-06 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000250,RS-100152,2027-01-06 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000251,RS-100152,2027-01-06 16:53,AG-LIM-02,entrega,Entregado al destinatario
+EV-000252,RS-100153,2027-01-11 10:02,AG-AQP-01,admision,Envío admitido en agencia
+EV-000253,RS-100153,2027-01-11 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000254,RS-100153,2027-01-14 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000255,RS-100153,2027-01-15 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000256,RS-100153,2027-01-15 11:02,AG-LIM-01,entrega,Entregado al destinatario
+EV-000257,RS-100154,2027-01-11 10:27,AG-TRU-01,admision,Envío admitido en agencia
+EV-000258,RS-100154,2027-01-11 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000259,RS-100154,2027-01-12 07:00,AG-CUS-01,llegada,Llega a la agencia de destino
+EV-000260,RS-100154,2027-01-13 09:00,AG-CUS-01,en_reparto,Sale a reparto
+EV-000261,RS-100154,2027-01-13 15:42,AG-CUS-01,entrega,Entregado al destinatario
+EV-000262,RS-100155,2027-01-13 10:00,AG-AQP-01,admision,Envío admitido en agencia
+EV-000263,RS-100155,2027-01-13 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000264,RS-100155,2027-01-18 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000265,RS-100155,2027-01-19 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000266,RS-100155,2027-01-19 11:25,AG-LIM-01,entrega,Entregado al destinatario
+EV-000267,RS-100156,2027-01-18 10:59,AG-LIM-02,admision,Envío admitido en agencia
+EV-000268,RS-100156,2027-01-18 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000269,RS-100156,2027-01-19 07:00,AG-PUN-01,llegada,Llega a la agencia de destino
+EV-000270,RS-100157,2027-01-15 10:25,AG-TRU-01,admision,Envío admitido en agencia
+EV-000271,RS-100157,2027-01-15 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000272,RS-100157,2027-01-20 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000273,RS-100157,2027-01-21 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000274,RS-100157,2027-01-21 13:30,AG-LIM-02,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000275,RS-100157,2027-01-22 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000276,RS-100157,2027-01-22 13:30,AG-LIM-02,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000277,RS-100157,2027-01-22 18:00,AG-LIM-02,custodia,En custodia en agencia por 7 días calendario: espera retiro
+EV-000278,RS-100158,2027-01-11 10:11,AG-PUN-01,admision,Envío admitido en agencia
+EV-000279,RS-100158,2027-01-11 20:00,AG-PUN-01,salida,Sale hacia la agencia de destino
+EV-000280,RS-100158,2027-01-14 07:00,AG-TRU-01,llegada,Llega a la agencia de destino
+EV-000281,RS-100158,2027-01-15 09:00,AG-TRU-01,en_reparto,Sale a reparto
+EV-000282,RS-100158,2027-01-15 13:03,AG-TRU-01,entrega,Entregado al destinatario
+EV-000283,RS-100159,2027-01-11 10:03,AG-LIM-02,admision,Envío admitido en agencia
+EV-000284,RS-100159,2027-01-11 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000285,RS-100159,2027-01-12 07:00,AG-HYO-01,llegada,Llega a la agencia de destino
+EV-000286,RS-100159,2027-01-12 09:00,AG-HYO-01,en_reparto,Sale a reparto
+EV-000287,RS-100159,2027-01-12 13:13,AG-HYO-01,entrega,Entregado al destinatario
+EV-000288,RS-100160,2027-01-12 10:00,AG-AQP-01,admision,Envío admitido en agencia
+EV-000289,RS-100160,2027-01-12 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000290,RS-100160,2027-01-17 07:00,AG-TRU-01,llegada,Llega a la agencia de destino
+EV-000291,RS-100160,2027-01-18 09:00,AG-TRU-01,en_reparto,Sale a reparto
+EV-000292,RS-100160,2027-01-18 11:12,AG-TRU-01,entrega,Entregado al destinatario
+EV-000293,RS-100161,2027-01-11 10:00,AG-AQP-01,admision,Envío admitido en agencia
+EV-000294,RS-100161,2027-01-11 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000295,RS-100161,2027-01-12 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000296,RS-100161,2027-01-19 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000297,RS-100161,2027-01-19 14:25,AG-LIM-02,entrega,Entregado al destinatario
+EV-000298,RS-100162,2027-01-11 10:57,AG-LIM-02,admision,Envío admitido en agencia
+EV-000299,RS-100162,2027-01-11 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000300,RS-100162,2027-01-14 07:00,AG-TRU-01,llegada,Llega a la agencia de destino
+EV-000301,RS-100162,2027-01-15 09:00,AG-TRU-01,en_reparto,Sale a reparto
+EV-000302,RS-100162,2027-01-15 11:31,AG-TRU-01,entrega,Entregado al destinatario
+EV-000303,RS-100163,2027-01-21 10:08,AG-AQP-01,admision,Envío admitido en agencia
+EV-000304,RS-100163,2027-01-21 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000305,RS-100164,2027-01-11 10:07,AG-PIU-01,admision,Envío admitido en agencia
+EV-000306,RS-100164,2027-01-11 20:00,AG-PIU-01,salida,Sale hacia la agencia de destino
+EV-000307,RS-100164,2027-01-12 07:00,AG-ICA-01,llegada,Llega a la agencia de destino
+EV-000308,RS-100164,2027-01-13 09:00,AG-ICA-01,en_reparto,Sale a reparto
+EV-000309,RS-100164,2027-01-13 12:21,AG-ICA-01,entrega,Entregado al destinatario
+EV-000310,RS-100165,2027-01-11 10:36,AG-CIX-01,admision,Envío admitido en agencia
+EV-000311,RS-100165,2027-01-11 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-000312,RS-100165,2027-01-14 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000313,RS-100165,2027-01-20 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000314,RS-100165,2027-01-20 12:46,AG-LIM-02,entrega,Entregado al destinatario
+EV-000315,RS-100166,2027-01-19 10:42,AG-PUN-01,admision,Envío admitido en agencia
+EV-000316,RS-100166,2027-01-19 20:00,AG-PUN-01,salida,Sale hacia la agencia de destino
+EV-000317,RS-100167,2027-01-13 10:01,AG-TRU-01,admision,Envío admitido en agencia
+EV-000318,RS-100167,2027-01-13 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000319,RS-100167,2027-01-14 07:00,AG-PIU-01,llegada,Llega a la agencia de destino
+EV-000320,RS-100167,2027-01-14 09:00,AG-PIU-01,en_reparto,Sale a reparto
+EV-000321,RS-100167,2027-01-14 16:15,AG-PIU-01,entrega,Entregado al destinatario
+EV-000322,RS-100168,2027-01-07 10:06,AG-AQP-01,admision,Envío admitido en agencia
+EV-000323,RS-100168,2027-01-07 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000324,RS-100168,2027-01-10 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000325,RS-100168,2027-01-11 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000326,RS-100168,2027-01-11 16:32,AG-LIM-02,entrega,Entregado al destinatario
+EV-000327,RS-100169,2027-01-14 10:35,AG-TRU-01,admision,Envío admitido en agencia
+EV-000328,RS-100169,2027-01-14 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000329,RS-100169,2027-01-19 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-000330,RS-100169,2027-01-20 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-000331,RS-100169,2027-01-20 13:30,AG-AQP-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000332,RS-100169,2027-01-21 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-000333,RS-100169,2027-01-21 13:08,AG-AQP-01,entrega,Entregado al destinatario
+EV-000334,RS-100170,2027-01-11 10:26,AG-PIU-01,admision,Envío admitido en agencia
+EV-000335,RS-100170,2027-01-11 20:00,AG-PIU-01,salida,Sale hacia la agencia de destino
+EV-000336,RS-100170,2027-01-14 07:00,AG-HYO-01,llegada,Llega a la agencia de destino
+EV-000337,RS-100170,2027-01-15 09:00,AG-HYO-01,en_reparto,Sale a reparto
+EV-000338,RS-100170,2027-01-15 13:08,AG-HYO-01,entrega,Entregado al destinatario
+EV-000339,RS-100171,2027-01-15 10:22,AG-LIM-02,admision,Envío admitido en agencia
+EV-000340,RS-100171,2027-01-15 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000341,RS-100171,2027-01-18 07:00,AG-CUS-01,llegada,Llega a la agencia de destino
+EV-000342,RS-100171,2027-01-19 09:00,AG-CUS-01,en_reparto,Sale a reparto
+EV-000343,RS-100171,2027-01-19 13:30,AG-CUS-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000344,RS-100171,2027-01-20 09:00,AG-CUS-01,en_reparto,Sale a reparto
+EV-000345,RS-100171,2027-01-20 13:28,AG-CUS-01,entrega,Entregado al destinatario
+EV-000346,RS-100172,2027-01-14 10:25,AG-PUN-01,admision,Envío admitido en agencia
+EV-000347,RS-100172,2027-01-14 20:00,AG-PUN-01,salida,Sale hacia la agencia de destino
+EV-000348,RS-100172,2027-01-15 07:00,AG-PUN-01,llegada,Llega a la agencia de destino
+EV-000349,RS-100172,2027-01-15 09:00,AG-PUN-01,en_reparto,Sale a reparto
+EV-000350,RS-100172,2027-01-15 13:30,AG-PUN-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000351,RS-100172,2027-01-18 09:00,AG-PUN-01,en_reparto,Sale a reparto
+EV-000352,RS-100172,2027-01-18 13:30,AG-PUN-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000353,RS-100172,2027-01-18 18:00,AG-PUN-01,custodia,En custodia en agencia por 7 días calendario: espera retiro
+EV-000354,RS-100173,2027-01-12 10:57,AG-CUS-01,admision,Envío admitido en agencia
+EV-000355,RS-100173,2027-01-12 20:00,AG-CUS-01,salida,Sale hacia la agencia de destino
+EV-000356,RS-100173,2027-01-13 07:00,AG-CIX-01,llegada,Llega a la agencia de destino
+EV-000357,RS-100173,2027-01-14 09:00,AG-CIX-01,en_reparto,Sale a reparto
+EV-000358,RS-100173,2027-01-14 13:30,AG-CIX-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000359,RS-100173,2027-01-15 09:00,AG-CIX-01,en_reparto,Sale a reparto
+EV-000360,RS-100173,2027-01-15 13:30,AG-CIX-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000361,RS-100173,2027-01-15 18:00,AG-CIX-01,custodia,En custodia en agencia por 7 días calendario: espera retiro
+EV-000362,RS-100174,2027-01-20 10:36,AG-AQP-01,admision,Envío admitido en agencia
+EV-000363,RS-100174,2027-01-20 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000364,RS-100175,2027-01-11 10:06,AG-CIX-01,admision,Envío admitido en agencia
+EV-000365,RS-100175,2027-01-11 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-000366,RS-100175,2027-01-12 07:00,AG-CIX-01,llegada,Llega a la agencia de destino
+EV-000367,RS-100175,2027-01-12 09:00,AG-CIX-01,en_reparto,Sale a reparto
+EV-000368,RS-100175,2027-01-12 15:42,AG-CIX-01,entrega,Entregado al destinatario
+EV-000369,RS-100176,2027-01-12 10:15,AG-AQP-01,admision,Envío admitido en agencia
+EV-000370,RS-100176,2027-01-12 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000371,RS-100176,2027-01-13 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000372,RS-100176,2027-01-18 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000373,RS-100176,2027-01-18 11:42,AG-LIM-01,entrega,Entregado al destinatario
+EV-000374,RS-100177,2027-01-11 10:05,AG-HYO-01,admision,Envío admitido en agencia
+EV-000375,RS-100177,2027-01-11 20:00,AG-HYO-01,salida,Sale hacia la agencia de destino
+EV-000376,RS-100177,2027-01-13 07:00,AG-IQT-01,llegada,Llega a la agencia de destino
+EV-000377,RS-100177,2027-01-14 09:00,AG-IQT-01,en_reparto,Sale a reparto
+EV-000378,RS-100177,2027-01-14 16:34,AG-IQT-01,entrega,Entregado al destinatario
+EV-000379,RS-100178,2027-01-12 10:36,AG-LIM-02,admision,Envío admitido en agencia
+EV-000380,RS-100178,2027-01-12 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000381,RS-100178,2027-01-17 07:00,AG-PUN-01,llegada,Llega a la agencia de destino
+EV-000382,RS-100178,2027-01-18 09:00,AG-PUN-01,en_reparto,Sale a reparto
+EV-000383,RS-100178,2027-01-18 13:30,AG-PUN-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000384,RS-100178,2027-01-19 09:00,AG-PUN-01,en_reparto,Sale a reparto
+EV-000385,RS-100178,2027-01-19 13:30,AG-PUN-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000386,RS-100179,2027-01-06 10:15,AG-CUS-01,admision,Envío admitido en agencia
+EV-000387,RS-100179,2027-01-06 20:00,AG-CUS-01,salida,Sale hacia la agencia de destino
+EV-000388,RS-100179,2027-01-07 07:00,AG-CUS-01,llegada,Llega a la agencia de destino
+EV-000389,RS-100179,2027-01-07 09:00,AG-CUS-01,en_reparto,Sale a reparto
+EV-000390,RS-100180,2027-01-07 10:51,AG-LIM-01,admision,Envío admitido en agencia
+EV-000391,RS-100180,2027-01-07 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000392,RS-100180,2027-01-12 07:00,AG-TRU-01,llegada,Llega a la agencia de destino
+EV-000393,RS-100180,2027-01-13 09:00,AG-TRU-01,en_reparto,Sale a reparto
+EV-000394,RS-100180,2027-01-13 15:57,AG-TRU-01,entrega,Entregado al destinatario
+EV-000395,RS-100181,2027-01-15 10:57,AG-AQP-01,admision,Envío admitido en agencia
+EV-000396,RS-100181,2027-01-15 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000397,RS-100181,2027-01-20 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000398,RS-100181,2027-01-21 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000399,RS-100181,2027-01-21 12:55,AG-LIM-01,entrega,Entregado al destinatario
+EV-000400,RS-100182,2027-01-11 10:14,AG-CIX-01,admision,Envío admitido en agencia
+EV-000401,RS-100182,2027-01-11 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-000402,RS-100182,2027-01-12 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000403,RS-100182,2027-01-13 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000404,RS-100182,2027-01-13 11:42,AG-LIM-01,entrega,Entregado al destinatario
+EV-000405,RS-100183,2027-01-11 10:45,AG-LIM-02,admision,Envío admitido en agencia
+EV-000406,RS-100183,2027-01-11 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000407,RS-100183,2027-01-12 07:00,AG-HYO-01,llegada,Llega a la agencia de destino
+EV-000408,RS-100183,2027-01-13 09:00,AG-HYO-01,en_reparto,Sale a reparto
+EV-000409,RS-100183,2027-01-13 15:07,AG-HYO-01,entrega,Entregado al destinatario
+EV-000410,RS-100184,2027-01-12 10:24,AG-TRU-01,admision,Envío admitido en agencia
+EV-000411,RS-100184,2027-01-12 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000412,RS-100184,2027-01-17 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000413,RS-100185,2027-01-11 10:45,AG-LIM-01,admision,Envío admitido en agencia
+EV-000414,RS-100185,2027-01-11 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000415,RS-100185,2027-01-14 07:00,AG-PUN-01,llegada,Llega a la agencia de destino
+EV-000416,RS-100185,2027-01-15 09:00,AG-PUN-01,en_reparto,Sale a reparto
+EV-000417,RS-100185,2027-01-15 13:30,AG-PUN-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000418,RS-100185,2027-01-18 09:00,AG-PUN-01,en_reparto,Sale a reparto
+EV-000419,RS-100185,2027-01-18 12:38,AG-PUN-01,entrega,Entregado al destinatario
+EV-000420,RS-100186,2027-01-11 10:45,AG-LIM-02,admision,Envío admitido en agencia
+EV-000421,RS-100186,2027-01-11 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000422,RS-100186,2027-01-18 07:00,AG-IQT-01,llegada,Llega a la agencia de destino
+EV-000423,RS-100186,2027-01-19 09:00,AG-IQT-01,en_reparto,Sale a reparto
+EV-000424,RS-100186,2027-01-19 13:30,AG-IQT-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000425,RS-100186,2027-01-20 09:00,AG-IQT-01,en_reparto,Sale a reparto
+EV-000426,RS-100186,2027-01-20 13:30,AG-IQT-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000427,RS-100186,2027-01-20 18:00,AG-IQT-01,custodia,En custodia en agencia por 7 días calendario: espera retiro
+EV-000428,RS-100187,2027-01-11 10:21,AG-LIM-01,admision,Envío admitido en agencia
+EV-000429,RS-100187,2027-01-11 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000430,RS-100187,2027-01-14 07:00,AG-PIU-01,llegada,Llega a la agencia de destino
+EV-000431,RS-100187,2027-01-15 09:00,AG-PIU-01,en_reparto,Sale a reparto
+EV-000432,RS-100187,2027-01-15 11:14,AG-PIU-01,entrega,Entregado al destinatario
+EV-000433,RS-100188,2027-01-06 10:48,AG-LIM-02,admision,Envío admitido en agencia
+EV-000434,RS-100188,2027-01-06 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000435,RS-100188,2027-01-11 07:00,AG-PIU-01,llegada,Llega a la agencia de destino
+EV-000436,RS-100188,2027-01-12 09:00,AG-PIU-01,en_reparto,Sale a reparto
+EV-000437,RS-100188,2027-01-12 15:40,AG-PIU-01,entrega,Entregado al destinatario
+EV-000438,RS-100188,2027-01-13 10:00,AG-PIU-01,incidencia,Destinatario reporta daño en el contenido
+EV-000439,RS-100189,2027-01-04 10:47,AG-LIM-01,admision,Envío admitido en agencia
+EV-000440,RS-100189,2027-01-04 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000441,RS-100189,2027-01-05 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000442,RS-100189,2027-01-11 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000443,RS-100189,2027-01-11 11:50,AG-LIM-02,entrega,Entregado al destinatario
+EV-000444,RS-100190,2027-01-13 10:25,AG-LIM-01,admision,Envío admitido en agencia
+EV-000445,RS-100190,2027-01-13 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000446,RS-100190,2027-01-14 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000447,RS-100190,2027-01-14 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000448,RS-100190,2027-01-14 14:07,AG-LIM-01,entrega,Entregado al destinatario
+EV-000449,RS-100191,2027-01-08 10:27,AG-AQP-01,admision,Envío admitido en agencia
+EV-000450,RS-100191,2027-01-08 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000451,RS-100191,2027-01-13 07:00,AG-PIU-01,llegada,Llega a la agencia de destino
+EV-000452,RS-100191,2027-01-14 09:00,AG-PIU-01,en_reparto,Sale a reparto
+EV-000453,RS-100191,2027-01-14 15:18,AG-PIU-01,entrega,Entregado al destinatario
+EV-000454,RS-100192,2027-01-11 10:05,AG-PUN-01,admision,Envío admitido en agencia
+EV-000455,RS-100192,2027-01-11 20:00,AG-PUN-01,salida,Sale hacia la agencia de destino
+EV-000456,RS-100192,2027-01-14 07:00,AG-PIU-01,llegada,Llega a la agencia de destino
+EV-000457,RS-100192,2027-01-15 09:00,AG-PIU-01,en_reparto,Sale a reparto
+EV-000458,RS-100192,2027-01-15 13:30,AG-PIU-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000459,RS-100192,2027-01-18 09:00,AG-PIU-01,en_reparto,Sale a reparto
+EV-000460,RS-100192,2027-01-18 11:09,AG-PIU-01,entrega,Entregado al destinatario
+EV-000461,RS-100193,2027-01-20 10:54,AG-CIX-01,admision,Envío admitido en agencia
+EV-000462,RS-100193,2027-01-20 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-000463,RS-100194,2027-01-19 10:40,AG-PIU-01,admision,Envío admitido en agencia
+EV-000464,RS-100194,2027-01-19 20:00,AG-PIU-01,salida,Sale hacia la agencia de destino
+EV-000465,RS-100194,2027-01-20 07:00,AG-CIX-01,llegada,Llega a la agencia de destino
+EV-000466,RS-100194,2027-01-21 09:00,AG-CIX-01,en_reparto,Sale a reparto
+EV-000467,RS-100194,2027-01-21 14:09,AG-CIX-01,entrega,Entregado al destinatario
+EV-000468,RS-100195,2027-01-04 10:34,AG-CIX-01,admision,Envío admitido en agencia
+EV-000469,RS-100195,2027-01-04 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-000470,RS-100195,2027-01-07 07:00,AG-TCQ-01,llegada,Llega a la agencia de destino
+EV-000471,RS-100195,2027-01-08 09:00,AG-TCQ-01,en_reparto,Sale a reparto
+EV-000472,RS-100195,2027-01-08 14:51,AG-TCQ-01,entrega,Entregado al destinatario
+EV-000473,RS-100196,2027-01-11 10:09,AG-TCQ-01,admision,Envío admitido en agencia
+EV-000474,RS-100196,2027-01-11 20:00,AG-TCQ-01,salida,Sale hacia la agencia de destino
+EV-000475,RS-100196,2027-01-14 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000476,RS-100196,2027-01-15 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000477,RS-100196,2027-01-15 15:51,AG-LIM-02,entrega,Entregado al destinatario
+EV-000478,RS-100197,2027-01-11 10:15,AG-LIM-01,admision,Envío admitido en agencia
+EV-000479,RS-100197,2027-01-11 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000480,RS-100197,2027-01-14 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-000481,RS-100197,2027-01-15 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-000482,RS-100197,2027-01-15 13:30,AG-AQP-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000483,RS-100197,2027-01-18 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-000484,RS-100197,2027-01-18 13:30,AG-AQP-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000485,RS-100198,2027-01-21 10:27,AG-PUN-01,admision,Envío admitido en agencia
+EV-000486,RS-100198,2027-01-21 20:00,AG-PUN-01,salida,Sale hacia la agencia de destino
+EV-000487,RS-100199,2027-01-05 10:55,AG-LIM-02,admision,Envío admitido en agencia
+EV-000488,RS-100199,2027-01-05 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000489,RS-100199,2027-01-06 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000490,RS-100199,2027-01-07 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000491,RS-100199,2027-01-07 13:47,AG-LIM-01,entrega,Entregado al destinatario
+EV-000492,RS-100200,2027-01-06 10:33,AG-LIM-02,admision,Envío admitido en agencia
+EV-000493,RS-100200,2027-01-06 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000494,RS-100200,2027-01-07 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000495,RS-100200,2027-01-07 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000496,RS-100200,2027-01-07 14:34,AG-LIM-02,entrega,Entregado al destinatario
+EV-000497,RS-100201,2027-01-04 10:55,AG-LIM-01,admision,Envío admitido en agencia
+EV-000498,RS-100201,2027-01-04 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000499,RS-100201,2027-01-07 07:00,AG-CUS-01,llegada,Llega a la agencia de destino
+EV-000500,RS-100201,2027-01-08 09:00,AG-CUS-01,en_reparto,Sale a reparto
+EV-000501,RS-100201,2027-01-08 13:30,AG-CUS-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000502,RS-100201,2027-01-11 09:00,AG-CUS-01,en_reparto,Sale a reparto
+EV-000503,RS-100201,2027-01-11 13:30,AG-CUS-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000504,RS-100201,2027-01-20 11:00,AG-CUS-01,devolucion,Custodia vencida sin retiro: se devuelve al remitente
+EV-000505,RS-100202,2027-01-04 10:13,AG-CIX-01,admision,Envío admitido en agencia
+EV-000506,RS-100202,2027-01-04 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-000507,RS-100202,2027-01-07 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-000508,RS-100202,2027-01-14 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-000509,RS-100202,2027-01-14 17:46,AG-AQP-01,entrega,Entregado al destinatario
+EV-000510,RS-100203,2027-01-04 10:24,AG-ICA-01,admision,Envío admitido en agencia
+EV-000511,RS-100203,2027-01-04 20:00,AG-ICA-01,salida,Sale hacia la agencia de destino
+EV-000512,RS-100203,2027-01-05 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000513,RS-100203,2027-01-07 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000514,RS-100203,2027-01-07 12:08,AG-LIM-02,entrega,Entregado al destinatario
+EV-000515,RS-100204,2027-01-11 10:10,AG-LIM-02,admision,Envío admitido en agencia
+EV-000516,RS-100204,2027-01-11 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000517,RS-100204,2027-01-14 07:00,AG-TCQ-01,llegada,Llega a la agencia de destino
+EV-000518,RS-100204,2027-01-19 09:00,AG-TCQ-01,en_reparto,Sale a reparto
+EV-000519,RS-100204,2027-01-19 13:37,AG-TCQ-01,entrega,Entregado al destinatario
+EV-000520,RS-100205,2027-01-08 10:42,AG-TRU-01,admision,Envío admitido en agencia
+EV-000521,RS-100205,2027-01-08 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000522,RS-100205,2027-01-13 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000523,RS-100205,2027-01-14 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000524,RS-100205,2027-01-14 15:28,AG-LIM-01,entrega,Entregado al destinatario
+EV-000525,RS-100206,2027-01-21 10:33,AG-PUN-01,admision,Envío admitido en agencia
+EV-000526,RS-100206,2027-01-21 20:00,AG-PUN-01,salida,Sale hacia la agencia de destino
+EV-000527,RS-100207,2027-01-08 10:34,AG-PIU-01,admision,Envío admitido en agencia
+EV-000528,RS-100207,2027-01-08 20:00,AG-PIU-01,salida,Sale hacia la agencia de destino
+EV-000529,RS-100207,2027-01-13 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-000530,RS-100207,2027-01-14 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-000531,RS-100207,2027-01-14 17:44,AG-AQP-01,entrega,Entregado al destinatario
+EV-000532,RS-100208,2027-01-19 10:24,AG-CIX-01,admision,Envío admitido en agencia
+EV-000533,RS-100208,2027-01-19 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-000534,RS-100209,2027-01-15 10:56,AG-PUN-01,admision,Envío admitido en agencia
+EV-000535,RS-100209,2027-01-15 20:00,AG-PUN-01,salida,Sale hacia la agencia de destino
+EV-000536,RS-100209,2027-01-18 07:00,AG-CUS-01,llegada,Llega a la agencia de destino
+EV-000537,RS-100209,2027-01-19 09:00,AG-CUS-01,en_reparto,Sale a reparto
+EV-000538,RS-100209,2027-01-19 11:00,AG-CUS-01,entrega,Entregado al destinatario
+EV-000539,RS-100210,2027-01-11 10:15,AG-LIM-02,admision,Envío admitido en agencia
+EV-000540,RS-100210,2027-01-11 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000541,RS-100210,2027-01-18 07:00,AG-IQT-01,llegada,Llega a la agencia de destino
+EV-000542,RS-100210,2027-01-19 09:00,AG-IQT-01,en_reparto,Sale a reparto
+EV-000543,RS-100210,2027-01-19 11:22,AG-IQT-01,entrega,Entregado al destinatario
+EV-000544,RS-100211,2027-01-19 10:49,AG-LIM-02,admision,Envío admitido en agencia
+EV-000545,RS-100211,2027-01-19 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000546,RS-100212,2027-01-18 10:51,AG-LIM-02,admision,Envío admitido en agencia
+EV-000547,RS-100212,2027-01-18 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000548,RS-100212,2027-01-19 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000549,RS-100212,2027-01-19 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000550,RS-100212,2027-01-19 13:21,AG-LIM-02,entrega,Entregado al destinatario
+EV-000551,RS-100213,2027-01-13 10:42,AG-CIX-01,admision,Envío admitido en agencia
+EV-000552,RS-100213,2027-01-13 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-000553,RS-100213,2027-01-18 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-000554,RS-100214,2027-01-11 10:14,AG-LIM-02,admision,Envío admitido en agencia
+EV-000555,RS-100214,2027-01-11 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000556,RS-100214,2027-01-12 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000557,RS-100214,2027-01-12 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000558,RS-100214,2027-01-12 12:50,AG-LIM-01,entrega,Entregado al destinatario
+EV-000559,RS-100215,2027-01-18 10:17,AG-CIX-01,admision,Envío admitido en agencia
+EV-000560,RS-100215,2027-01-18 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-000561,RS-100215,2027-01-21 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000562,RS-100216,2027-01-13 10:06,AG-HYO-01,admision,Envío admitido en agencia
+EV-000563,RS-100216,2027-01-13 20:00,AG-HYO-01,salida,Sale hacia la agencia de destino
+EV-000564,RS-100216,2027-01-14 07:00,AG-HYO-01,llegada,Llega a la agencia de destino
+EV-000565,RS-100216,2027-01-18 09:00,AG-HYO-01,en_reparto,Sale a reparto
+EV-000566,RS-100216,2027-01-18 13:51,AG-HYO-01,entrega,Entregado al destinatario
+EV-000567,RS-100217,2027-01-18 10:39,AG-CIX-01,admision,Envío admitido en agencia
+EV-000568,RS-100217,2027-01-18 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-000569,RS-100217,2027-01-19 07:00,AG-TRU-01,llegada,Llega a la agencia de destino
+EV-000570,RS-100217,2027-01-20 09:00,AG-TRU-01,en_reparto,Sale a reparto
+EV-000571,RS-100217,2027-01-20 12:27,AG-TRU-01,entrega,Entregado al destinatario
+EV-000572,RS-100218,2027-01-19 10:08,AG-AQP-01,admision,Envío admitido en agencia
+EV-000573,RS-100218,2027-01-19 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000574,RS-100218,2027-01-20 07:00,AG-TRU-01,llegada,Llega a la agencia de destino
+EV-000575,RS-100218,2027-01-21 09:00,AG-TRU-01,en_reparto,Sale a reparto
+EV-000576,RS-100218,2027-01-21 13:23,AG-TRU-01,entrega,Entregado al destinatario
+EV-000577,RS-100219,2027-01-05 10:26,AG-PIU-01,admision,Envío admitido en agencia
+EV-000578,RS-100219,2027-01-05 20:00,AG-PIU-01,salida,Sale hacia la agencia de destino
+EV-000579,RS-100219,2027-01-06 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000580,RS-100219,2027-01-07 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000581,RS-100219,2027-01-07 16:36,AG-LIM-02,entrega,Entregado al destinatario
+EV-000582,RS-100220,2027-01-18 10:40,AG-LIM-01,admision,Envío admitido en agencia
+EV-000583,RS-100220,2027-01-18 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000584,RS-100220,2027-01-19 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000585,RS-100220,2027-01-19 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000586,RS-100220,2027-01-19 12:47,AG-LIM-01,entrega,Entregado al destinatario
+EV-000587,RS-100221,2027-01-05 10:02,AG-LIM-01,admision,Envío admitido en agencia
+EV-000588,RS-100221,2027-01-05 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000589,RS-100221,2027-01-10 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-000590,RS-100221,2027-01-12 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-000591,RS-100221,2027-01-12 12:21,AG-AQP-01,entrega,Entregado al destinatario
+EV-000592,RS-100222,2027-01-18 10:41,AG-TRU-01,admision,Envío admitido en agencia
+EV-000593,RS-100222,2027-01-18 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000594,RS-100222,2027-01-21 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-000595,RS-100223,2027-01-19 10:12,AG-TRU-01,admision,Envío admitido en agencia
+EV-000596,RS-100223,2027-01-19 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000597,RS-100224,2027-01-05 10:43,AG-LIM-01,admision,Envío admitido en agencia
+EV-000598,RS-100224,2027-01-05 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000599,RS-100224,2027-01-10 07:00,AG-CIX-01,llegada,Llega a la agencia de destino
+EV-000600,RS-100224,2027-01-11 09:00,AG-CIX-01,en_reparto,Sale a reparto
+EV-000601,RS-100224,2027-01-11 17:56,AG-CIX-01,entrega,Entregado al destinatario
+EV-000602,RS-100225,2027-01-11 10:50,AG-LIM-02,admision,Envío admitido en agencia
+EV-000603,RS-100225,2027-01-11 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000604,RS-100225,2027-01-12 07:00,AG-CUS-01,llegada,Llega a la agencia de destino
+EV-000605,RS-100225,2027-01-13 09:00,AG-CUS-01,en_reparto,Sale a reparto
+EV-000606,RS-100225,2027-01-13 15:31,AG-CUS-01,entrega,Entregado al destinatario
+EV-000607,RS-100226,2027-01-06 10:53,AG-IQT-01,admision,Envío admitido en agencia
+EV-000608,RS-100226,2027-01-06 20:00,AG-IQT-01,salida,Sale hacia la agencia de destino
+EV-000609,RS-100226,2027-01-13 07:00,AG-TRU-01,llegada,Llega a la agencia de destino
+EV-000610,RS-100226,2027-01-14 09:00,AG-TRU-01,en_reparto,Sale a reparto
+EV-000611,RS-100226,2027-01-14 17:23,AG-TRU-01,entrega,Entregado al destinatario
+EV-000612,RS-100227,2027-01-04 10:41,AG-LIM-01,admision,Envío admitido en agencia
+EV-000613,RS-100227,2027-01-04 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000614,RS-100227,2027-01-05 07:00,AG-ICA-01,llegada,Llega a la agencia de destino
+EV-000615,RS-100227,2027-01-06 09:00,AG-ICA-01,en_reparto,Sale a reparto
+EV-000616,RS-100227,2027-01-06 11:37,AG-ICA-01,entrega,Entregado al destinatario
+EV-000617,RS-100228,2027-01-13 10:56,AG-PIU-01,admision,Envío admitido en agencia
+EV-000618,RS-100228,2027-01-13 20:00,AG-PIU-01,salida,Sale hacia la agencia de destino
+EV-000619,RS-100228,2027-01-18 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000620,RS-100228,2027-01-19 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000621,RS-100228,2027-01-19 12:49,AG-LIM-02,entrega,Entregado al destinatario
+EV-000622,RS-100229,2027-01-19 10:39,AG-PUN-01,admision,Envío admitido en agencia
+EV-000623,RS-100229,2027-01-19 20:00,AG-PUN-01,salida,Sale hacia la agencia de destino
+EV-000624,RS-100229,2027-01-20 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000625,RS-100229,2027-01-21 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000626,RS-100229,2027-01-21 14:57,AG-LIM-02,entrega,Entregado al destinatario
+EV-000627,RS-100230,2027-01-19 10:55,AG-LIM-02,admision,Envío admitido en agencia
+EV-000628,RS-100230,2027-01-19 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000629,RS-100231,2027-01-11 10:17,AG-LIM-02,admision,Envío admitido en agencia
+EV-000630,RS-100231,2027-01-11 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000631,RS-100231,2027-01-12 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000632,RS-100231,2027-01-12 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000633,RS-100231,2027-01-12 11:39,AG-LIM-01,entrega,Entregado al destinatario
+EV-000634,RS-100232,2027-01-21 10:52,AG-TRU-01,admision,Envío admitido en agencia
+EV-000635,RS-100232,2027-01-21 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000636,RS-100233,2027-01-04 10:52,AG-TRU-01,admision,Envío admitido en agencia
+EV-000637,RS-100233,2027-01-04 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000638,RS-100233,2027-01-07 07:00,AG-CUS-01,llegada,Llega a la agencia de destino
+EV-000639,RS-100233,2027-01-08 09:00,AG-CUS-01,en_reparto,Sale a reparto
+EV-000640,RS-100233,2027-01-08 15:09,AG-CUS-01,entrega,Entregado al destinatario
+EV-000641,RS-100234,2027-01-06 10:54,AG-AQP-01,admision,Envío admitido en agencia
+EV-000642,RS-100234,2027-01-06 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000643,RS-100234,2027-01-07 07:00,AG-TCQ-01,llegada,Llega a la agencia de destino
+EV-000644,RS-100234,2027-01-08 09:00,AG-TCQ-01,en_reparto,Sale a reparto
+EV-000645,RS-100234,2027-01-08 13:30,AG-TCQ-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000646,RS-100234,2027-01-11 09:00,AG-TCQ-01,en_reparto,Sale a reparto
+EV-000647,RS-100234,2027-01-11 13:30,AG-TCQ-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000648,RS-100234,2027-01-11 18:00,AG-TCQ-01,custodia,En custodia en agencia por 7 días calendario: espera retiro
+EV-000649,RS-100235,2027-01-11 10:50,AG-AQP-01,admision,Envío admitido en agencia
+EV-000650,RS-100235,2027-01-11 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000651,RS-100235,2027-01-14 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000652,RS-100235,2027-01-15 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000653,RS-100235,2027-01-15 11:41,AG-LIM-02,entrega,Entregado al destinatario
+EV-000654,RS-100235,2027-01-16 10:00,AG-LIM-02,incidencia,Destinatario reporta daño en el contenido
+EV-000655,RS-100236,2027-01-19 10:00,AG-LIM-02,admision,Envío admitido en agencia
+EV-000656,RS-100236,2027-01-19 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000657,RS-100236,2027-01-20 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000658,RS-100236,2027-01-20 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000659,RS-100236,2027-01-20 17:00,AG-LIM-01,entrega,Entregado al destinatario
+EV-000660,RS-100236,2027-01-21 10:00,AG-LIM-01,incidencia,Destinatario reporta daño en el contenido
+EV-000661,RS-100237,2027-01-11 10:42,AG-AQP-01,admision,Envío admitido en agencia
+EV-000662,RS-100237,2027-01-11 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000663,RS-100237,2027-01-12 07:00,AG-PUN-01,llegada,Llega a la agencia de destino
+EV-000664,RS-100237,2027-01-13 09:00,AG-PUN-01,en_reparto,Sale a reparto
+EV-000665,RS-100237,2027-01-13 16:39,AG-PUN-01,entrega,Entregado al destinatario
+EV-000666,RS-100238,2027-01-11 10:37,AG-AQP-01,admision,Envío admitido en agencia
+EV-000667,RS-100238,2027-01-11 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000668,RS-100238,2027-01-12 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-000669,RS-100238,2027-01-15 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-000670,RS-100238,2027-01-15 17:24,AG-AQP-01,entrega,Entregado al destinatario
+EV-000671,RS-100239,2027-01-21 10:34,AG-TRU-01,admision,Envío admitido en agencia
+EV-000672,RS-100239,2027-01-21 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000673,RS-100240,2027-01-20 10:01,AG-PUN-01,admision,Envío admitido en agencia
+EV-000674,RS-100240,2027-01-20 20:00,AG-PUN-01,salida,Sale hacia la agencia de destino
+EV-000675,RS-100241,2027-01-18 10:56,AG-PIU-01,admision,Envío admitido en agencia
+EV-000676,RS-100241,2027-01-18 20:00,AG-PIU-01,salida,Sale hacia la agencia de destino
+EV-000677,RS-100241,2027-01-19 07:00,AG-PIU-01,llegada,Llega a la agencia de destino
+EV-000678,RS-100241,2027-01-19 09:00,AG-PIU-01,en_reparto,Sale a reparto
+EV-000679,RS-100241,2027-01-19 14:47,AG-PIU-01,entrega,Entregado al destinatario
+EV-000680,RS-100242,2027-01-15 10:30,AG-LIM-02,admision,Envío admitido en agencia
+EV-000681,RS-100242,2027-01-15 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000682,RS-100242,2027-01-18 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000683,RS-100242,2027-01-18 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000684,RS-100242,2027-01-18 17:54,AG-LIM-02,entrega,Entregado al destinatario
+EV-000685,RS-100243,2027-01-18 10:56,AG-AQP-01,admision,Envío admitido en agencia
+EV-000686,RS-100243,2027-01-18 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000687,RS-100243,2027-01-21 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000688,RS-100243,2027-01-22 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000689,RS-100243,2027-01-22 13:30,AG-LIM-02,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000690,RS-100244,2027-01-12 10:31,AG-TCQ-01,admision,Envío admitido en agencia
+EV-000691,RS-100244,2027-01-12 20:00,AG-TCQ-01,salida,Sale hacia la agencia de destino
+EV-000692,RS-100244,2027-01-17 07:00,AG-CUS-01,llegada,Llega a la agencia de destino
+EV-000693,RS-100244,2027-01-18 09:00,AG-CUS-01,en_reparto,Sale a reparto
+EV-000694,RS-100244,2027-01-18 15:37,AG-CUS-01,entrega,Entregado al destinatario
+EV-000695,RS-100245,2027-01-11 10:25,AG-LIM-02,admision,Envío admitido en agencia
+EV-000696,RS-100245,2027-01-11 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000697,RS-100245,2027-01-12 07:00,AG-CUS-01,llegada,Llega a la agencia de destino
+EV-000698,RS-100245,2027-01-15 09:00,AG-CUS-01,en_reparto,Sale a reparto
+EV-000699,RS-100245,2027-01-15 15:18,AG-CUS-01,entrega,Entregado al destinatario
+EV-000700,RS-100246,2027-01-11 10:55,AG-TCQ-01,admision,Envío admitido en agencia
+EV-000701,RS-100246,2027-01-11 20:00,AG-TCQ-01,salida,Sale hacia la agencia de destino
+EV-000702,RS-100246,2027-01-14 07:00,AG-HYO-01,llegada,Llega a la agencia de destino
+EV-000703,RS-100246,2027-01-15 09:00,AG-HYO-01,en_reparto,Sale a reparto
+EV-000704,RS-100246,2027-01-15 16:07,AG-HYO-01,entrega,Entregado al destinatario
+EV-000705,RS-100247,2027-01-11 10:40,AG-AQP-01,admision,Envío admitido en agencia
+EV-000706,RS-100247,2027-01-11 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000707,RS-100247,2027-01-12 07:00,AG-PIU-01,llegada,Llega a la agencia de destino
+EV-000708,RS-100247,2027-01-13 09:00,AG-PIU-01,en_reparto,Sale a reparto
+EV-000709,RS-100247,2027-01-13 16:36,AG-PIU-01,entrega,Entregado al destinatario
+EV-000710,RS-100248,2027-01-11 10:26,AG-LIM-02,admision,Envío admitido en agencia
+EV-000711,RS-100248,2027-01-11 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000712,RS-100248,2027-01-14 07:00,AG-CUS-01,llegada,Llega a la agencia de destino
+EV-000713,RS-100248,2027-01-21 09:00,AG-CUS-01,en_reparto,Sale a reparto
+EV-000714,RS-100248,2027-01-21 14:50,AG-CUS-01,entrega,Entregado al destinatario
+EV-000715,RS-100249,2027-01-07 10:57,AG-AQP-01,admision,Envío admitido en agencia
+EV-000716,RS-100249,2027-01-07 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000717,RS-100249,2027-01-08 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-000718,RS-100249,2027-01-08 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-000719,RS-100249,2027-01-08 11:35,AG-AQP-01,entrega,Entregado al destinatario
+EV-000720,RS-100250,2027-01-21 10:28,AG-LIM-02,admision,Envío admitido en agencia
+EV-000721,RS-100250,2027-01-21 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000722,RS-100251,2027-01-05 10:36,AG-LIM-01,admision,Envío admitido en agencia
+EV-000723,RS-100251,2027-01-05 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000724,RS-100251,2027-01-06 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000725,RS-100251,2027-01-06 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000726,RS-100251,2027-01-06 17:08,AG-LIM-01,entrega,Entregado al destinatario
+EV-000727,RS-100252,2027-01-21 10:42,AG-CIX-01,admision,Envío admitido en agencia
+EV-000728,RS-100252,2027-01-21 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-000729,RS-100252,2027-01-22 07:00,AG-CIX-01,llegada,Llega a la agencia de destino
+EV-000730,RS-100252,2027-01-22 09:00,AG-CIX-01,en_reparto,Sale a reparto
+EV-000731,RS-100253,2027-01-15 10:41,AG-LIM-02,admision,Envío admitido en agencia
+EV-000732,RS-100253,2027-01-15 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000733,RS-100253,2027-01-20 07:00,AG-CUS-01,llegada,Llega a la agencia de destino
+EV-000734,RS-100253,2027-01-21 09:00,AG-CUS-01,en_reparto,Sale a reparto
+EV-000735,RS-100253,2027-01-21 14:25,AG-CUS-01,entrega,Entregado al destinatario
+EV-000736,RS-100254,2027-01-13 10:40,AG-LIM-02,admision,Envío admitido en agencia
+EV-000737,RS-100254,2027-01-13 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000738,RS-100254,2027-01-18 07:00,AG-PIU-01,llegada,Llega a la agencia de destino
+EV-000739,RS-100254,2027-01-19 09:00,AG-PIU-01,en_reparto,Sale a reparto
+EV-000740,RS-100254,2027-01-19 13:28,AG-PIU-01,entrega,Entregado al destinatario
+EV-000741,RS-100255,2027-01-05 10:23,AG-AQP-01,admision,Envío admitido en agencia
+EV-000742,RS-100255,2027-01-05 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000743,RS-100255,2027-01-06 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-000744,RS-100255,2027-01-06 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-000745,RS-100256,2027-01-11 10:50,AG-CIX-01,admision,Envío admitido en agencia
+EV-000746,RS-100256,2027-01-11 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-000747,RS-100256,2027-01-14 07:00,AG-TCQ-01,llegada,Llega a la agencia de destino
+EV-000748,RS-100256,2027-01-15 09:00,AG-TCQ-01,en_reparto,Sale a reparto
+EV-000749,RS-100256,2027-01-15 17:37,AG-TCQ-01,entrega,Entregado al destinatario
+EV-000750,RS-100257,2027-01-11 10:47,AG-TRU-01,admision,Envío admitido en agencia
+EV-000751,RS-100257,2027-01-11 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000752,RS-100257,2027-01-14 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-000753,RS-100257,2027-01-15 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-000754,RS-100257,2027-01-15 12:37,AG-AQP-01,entrega,Entregado al destinatario
+EV-000755,RS-100258,2027-01-08 10:43,AG-TRU-01,admision,Envío admitido en agencia
+EV-000756,RS-100258,2027-01-08 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000757,RS-100258,2027-01-13 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-000758,RS-100258,2027-01-14 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-000759,RS-100258,2027-01-14 13:48,AG-AQP-01,entrega,Entregado al destinatario
+EV-000760,RS-100259,2027-01-11 10:13,AG-LIM-01,admision,Envío admitido en agencia
+EV-000761,RS-100259,2027-01-11 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000762,RS-100259,2027-01-14 07:00,AG-CIX-01,llegada,Llega a la agencia de destino
+EV-000763,RS-100259,2027-01-15 09:00,AG-CIX-01,en_reparto,Sale a reparto
+EV-000764,RS-100259,2027-01-15 12:11,AG-CIX-01,entrega,Entregado al destinatario
+EV-000765,RS-100260,2027-01-11 10:50,AG-AQP-01,admision,Envío admitido en agencia
+EV-000766,RS-100260,2027-01-11 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000767,RS-100260,2027-01-14 07:00,AG-HYO-01,llegada,Llega a la agencia de destino
+EV-000768,RS-100260,2027-01-15 09:00,AG-HYO-01,en_reparto,Sale a reparto
+EV-000769,RS-100260,2027-01-15 13:30,AG-HYO-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000770,RS-100260,2027-01-18 09:00,AG-HYO-01,en_reparto,Sale a reparto
+EV-000771,RS-100260,2027-01-18 14:30,AG-HYO-01,entrega,Entregado al destinatario
+EV-000772,RS-100261,2027-01-06 10:21,AG-IQT-01,admision,Envío admitido en agencia
+EV-000773,RS-100261,2027-01-06 20:00,AG-IQT-01,salida,Sale hacia la agencia de destino
+EV-000774,RS-100261,2027-01-13 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000775,RS-100261,2027-01-15 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000776,RS-100261,2027-01-15 13:20,AG-LIM-01,entrega,Entregado al destinatario
+EV-000777,RS-100262,2027-01-19 10:18,AG-LIM-01,admision,Envío admitido en agencia
+EV-000778,RS-100262,2027-01-19 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000779,RS-100262,2027-01-20 07:00,AG-HYO-01,llegada,Llega a la agencia de destino
+EV-000780,RS-100262,2027-01-21 09:00,AG-HYO-01,en_reparto,Sale a reparto
+EV-000781,RS-100262,2027-01-21 17:13,AG-HYO-01,entrega,Entregado al destinatario
+EV-000782,RS-100263,2027-01-20 10:38,AG-TRU-01,admision,Envío admitido en agencia
+EV-000783,RS-100263,2027-01-20 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000784,RS-100264,2027-01-08 10:38,AG-AQP-01,admision,Envío admitido en agencia
+EV-000785,RS-100264,2027-01-08 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000786,RS-100264,2027-01-12 07:00,AG-IQT-01,llegada,Llega a la agencia de destino
+EV-000787,RS-100264,2027-01-13 09:00,AG-IQT-01,en_reparto,Sale a reparto
+EV-000788,RS-100264,2027-01-13 17:54,AG-IQT-01,entrega,Entregado al destinatario
+EV-000789,RS-100265,2027-01-14 10:36,AG-HYO-01,admision,Envío admitido en agencia
+EV-000790,RS-100265,2027-01-14 20:00,AG-HYO-01,salida,Sale hacia la agencia de destino
+EV-000791,RS-100265,2027-01-17 07:00,AG-CIX-01,llegada,Llega a la agencia de destino
+EV-000792,RS-100265,2027-01-22 09:00,AG-CIX-01,en_reparto,Sale a reparto
+EV-000793,RS-100265,2027-01-22 17:14,AG-CIX-01,entrega,Entregado al destinatario
+EV-000794,RS-100266,2027-01-11 10:34,AG-AQP-01,admision,Envío admitido en agencia
+EV-000795,RS-100266,2027-01-11 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000796,RS-100266,2027-01-12 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000797,RS-100266,2027-01-13 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000798,RS-100266,2027-01-13 17:34,AG-LIM-01,entrega,Entregado al destinatario
+EV-000799,RS-100267,2027-01-19 10:36,AG-AQP-01,admision,Envío admitido en agencia
+EV-000800,RS-100267,2027-01-19 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000801,RS-100267,2027-01-20 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000802,RS-100267,2027-01-21 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000803,RS-100267,2027-01-21 16:02,AG-LIM-02,entrega,Entregado al destinatario
+EV-000804,RS-100268,2027-01-11 10:40,AG-LIM-02,admision,Envío admitido en agencia
+EV-000805,RS-100268,2027-01-11 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000806,RS-100268,2027-01-14 07:00,AG-CUS-01,llegada,Llega a la agencia de destino
+EV-000807,RS-100268,2027-01-15 09:00,AG-CUS-01,en_reparto,Sale a reparto
+EV-000808,RS-100268,2027-01-15 11:11,AG-CUS-01,entrega,Entregado al destinatario
+EV-000809,RS-100269,2027-01-15 10:57,AG-AQP-01,admision,Envío admitido en agencia
+EV-000810,RS-100269,2027-01-15 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000811,RS-100269,2027-01-20 07:00,AG-CUS-01,llegada,Llega a la agencia de destino
+EV-000812,RS-100269,2027-01-21 09:00,AG-CUS-01,en_reparto,Sale a reparto
+EV-000813,RS-100269,2027-01-21 16:02,AG-CUS-01,entrega,Entregado al destinatario
+EV-000814,RS-100270,2027-01-04 10:22,AG-ICA-01,admision,Envío admitido en agencia
+EV-000815,RS-100270,2027-01-04 20:00,AG-ICA-01,salida,Sale hacia la agencia de destino
+EV-000816,RS-100270,2027-01-05 07:00,AG-HYO-01,llegada,Llega a la agencia de destino
+EV-000817,RS-100270,2027-01-05 09:00,AG-HYO-01,en_reparto,Sale a reparto
+EV-000818,RS-100270,2027-01-05 13:30,AG-HYO-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000819,RS-100270,2027-01-06 09:00,AG-HYO-01,en_reparto,Sale a reparto
+EV-000820,RS-100270,2027-01-06 13:30,AG-HYO-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000821,RS-100270,2027-01-15 11:00,AG-HYO-01,devolucion,Custodia vencida sin retiro: se devuelve al remitente
+EV-000822,RS-100271,2027-01-18 10:06,AG-PIU-01,admision,Envío admitido en agencia
+EV-000823,RS-100271,2027-01-18 20:00,AG-PIU-01,salida,Sale hacia la agencia de destino
+EV-000824,RS-100271,2027-01-21 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000825,RS-100271,2027-01-22 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000826,RS-100271,2027-01-22 17:04,AG-LIM-01,entrega,Entregado al destinatario
+EV-000827,RS-100272,2027-01-08 10:53,AG-CIX-01,admision,Envío admitido en agencia
+EV-000828,RS-100272,2027-01-08 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-000829,RS-100272,2027-01-13 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000830,RS-100272,2027-01-20 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000831,RS-100272,2027-01-20 17:48,AG-LIM-01,entrega,Entregado al destinatario
+EV-000832,RS-100273,2027-01-18 10:30,AG-LIM-02,admision,Envío admitido en agencia
+EV-000833,RS-100273,2027-01-18 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000834,RS-100273,2027-01-21 07:00,AG-TRU-01,llegada,Llega a la agencia de destino
+EV-000835,RS-100273,2027-01-22 09:00,AG-TRU-01,en_reparto,Sale a reparto
+EV-000836,RS-100273,2027-01-22 12:58,AG-TRU-01,entrega,Entregado al destinatario
+EV-000837,RS-100274,2027-01-18 10:15,AG-HYO-01,admision,Envío admitido en agencia
+EV-000838,RS-100274,2027-01-18 20:00,AG-HYO-01,salida,Sale hacia la agencia de destino
+EV-000839,RS-100274,2027-01-21 07:00,AG-TRU-01,llegada,Llega a la agencia de destino
+EV-000840,RS-100274,2027-01-22 09:00,AG-TRU-01,en_reparto,Sale a reparto
+EV-000841,RS-100274,2027-01-22 11:30,AG-TRU-01,entrega,Entregado al destinatario
+EV-000842,RS-100275,2027-01-11 10:49,AG-LIM-01,admision,Envío admitido en agencia
+EV-000843,RS-100275,2027-01-11 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000844,RS-100275,2027-01-12 07:00,AG-HYO-01,llegada,Llega a la agencia de destino
+EV-000845,RS-100275,2027-01-20 09:00,AG-HYO-01,en_reparto,Sale a reparto
+EV-000846,RS-100275,2027-01-20 14:54,AG-HYO-01,entrega,Entregado al destinatario
+EV-000847,RS-100276,2027-01-18 10:10,AG-HYO-01,admision,Envío admitido en agencia
+EV-000848,RS-100276,2027-01-18 20:00,AG-HYO-01,salida,Sale hacia la agencia de destino
+EV-000849,RS-100276,2027-01-19 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000850,RS-100276,2027-01-20 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000851,RS-100276,2027-01-20 15:10,AG-LIM-01,entrega,Entregado al destinatario
+EV-000852,RS-100277,2027-01-11 10:34,AG-AQP-01,admision,Envío admitido en agencia
+EV-000853,RS-100277,2027-01-11 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000854,RS-100277,2027-01-12 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000855,RS-100277,2027-01-13 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000856,RS-100277,2027-01-13 15:01,AG-LIM-02,entrega,Entregado al destinatario
+EV-000857,RS-100278,2027-01-07 10:45,AG-IQT-01,admision,Envío admitido en agencia
+EV-000858,RS-100278,2027-01-07 20:00,AG-IQT-01,salida,Sale hacia la agencia de destino
+EV-000859,RS-100278,2027-01-14 07:00,AG-PIU-01,llegada,Llega a la agencia de destino
+EV-000860,RS-100278,2027-01-20 09:00,AG-PIU-01,en_reparto,Sale a reparto
+EV-000861,RS-100278,2027-01-20 16:24,AG-PIU-01,entrega,Entregado al destinatario
+EV-000862,RS-100279,2027-01-14 10:48,AG-AQP-01,admision,Envío admitido en agencia
+EV-000863,RS-100279,2027-01-14 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000864,RS-100279,2027-01-19 07:00,AG-PUN-01,llegada,Llega a la agencia de destino
+EV-000865,RS-100279,2027-01-20 09:00,AG-PUN-01,en_reparto,Sale a reparto
+EV-000866,RS-100279,2027-01-20 14:28,AG-PUN-01,entrega,Entregado al destinatario
+EV-000867,RS-100280,2027-01-19 10:07,AG-LIM-01,admision,Envío admitido en agencia
+EV-000868,RS-100280,2027-01-19 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000869,RS-100280,2027-01-20 07:00,AG-HYO-01,llegada,Llega a la agencia de destino
+EV-000870,RS-100280,2027-01-21 09:00,AG-HYO-01,en_reparto,Sale a reparto
+EV-000871,RS-100280,2027-01-21 17:51,AG-HYO-01,entrega,Entregado al destinatario
+EV-000872,RS-100281,2027-01-21 10:59,AG-HYO-01,admision,Envío admitido en agencia
+EV-000873,RS-100281,2027-01-21 20:00,AG-HYO-01,salida,Sale hacia la agencia de destino
+EV-000874,RS-100282,2027-01-18 10:48,AG-LIM-02,admision,Envío admitido en agencia
+EV-000875,RS-100282,2027-01-18 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000876,RS-100282,2027-01-19 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000877,RS-100282,2027-01-19 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000878,RS-100282,2027-01-19 13:06,AG-LIM-01,entrega,Entregado al destinatario
+EV-000879,RS-100283,2027-01-18 10:26,AG-LIM-02,admision,Envío admitido en agencia
+EV-000880,RS-100283,2027-01-18 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000881,RS-100283,2027-01-19 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-000882,RS-100283,2027-01-20 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-000883,RS-100283,2027-01-20 13:30,AG-AQP-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000884,RS-100283,2027-01-21 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-000885,RS-100283,2027-01-21 13:30,AG-AQP-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000886,RS-100284,2027-01-19 10:56,AG-LIM-01,admision,Envío admitido en agencia
+EV-000887,RS-100284,2027-01-19 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000888,RS-100284,2027-01-20 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000889,RS-100284,2027-01-20 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000890,RS-100284,2027-01-20 13:30,AG-LIM-02,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000891,RS-100284,2027-01-21 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000892,RS-100284,2027-01-21 13:30,AG-LIM-02,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-000893,RS-100284,2027-01-21 18:00,AG-LIM-02,custodia,En custodia en agencia por 7 días calendario: espera retiro
+EV-000894,RS-100285,2027-01-11 10:06,AG-PIU-01,admision,Envío admitido en agencia
+EV-000895,RS-100285,2027-01-11 20:00,AG-PIU-01,salida,Sale hacia la agencia de destino
+EV-000896,RS-100285,2027-01-14 07:00,AG-CUS-01,llegada,Llega a la agencia de destino
+EV-000897,RS-100285,2027-01-15 09:00,AG-CUS-01,en_reparto,Sale a reparto
+EV-000898,RS-100285,2027-01-15 13:13,AG-CUS-01,entrega,Entregado al destinatario
+EV-000899,RS-100286,2027-01-13 10:39,AG-PIU-01,admision,Envío admitido en agencia
+EV-000900,RS-100286,2027-01-13 20:00,AG-PIU-01,salida,Sale hacia la agencia de destino
+EV-000901,RS-100286,2027-01-14 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000902,RS-100286,2027-01-15 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000903,RS-100286,2027-01-15 11:58,AG-LIM-02,entrega,Entregado al destinatario
+EV-000904,RS-100287,2027-01-11 10:15,AG-AQP-01,admision,Envío admitido en agencia
+EV-000905,RS-100287,2027-01-11 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000906,RS-100287,2027-01-14 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000907,RS-100287,2027-01-15 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000908,RS-100287,2027-01-15 12:11,AG-LIM-01,entrega,Entregado al destinatario
+EV-000909,RS-100288,2027-01-08 10:07,AG-TRU-01,admision,Envío admitido en agencia
+EV-000910,RS-100288,2027-01-08 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000911,RS-100288,2027-01-11 07:00,AG-PUN-01,llegada,Llega a la agencia de destino
+EV-000912,RS-100288,2027-01-12 09:00,AG-PUN-01,en_reparto,Sale a reparto
+EV-000913,RS-100288,2027-01-12 12:06,AG-PUN-01,entrega,Entregado al destinatario
+EV-000914,RS-100289,2027-01-13 10:50,AG-PIU-01,admision,Envío admitido en agencia
+EV-000915,RS-100289,2027-01-13 20:00,AG-PIU-01,salida,Sale hacia la agencia de destino
+EV-000916,RS-100289,2027-01-18 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000917,RS-100289,2027-01-20 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000918,RS-100289,2027-01-20 16:47,AG-LIM-01,entrega,Entregado al destinatario
+EV-000919,RS-100290,2027-01-18 10:35,AG-IQT-01,admision,Envío admitido en agencia
+EV-000920,RS-100290,2027-01-18 20:00,AG-IQT-01,salida,Sale hacia la agencia de destino
+EV-000921,RS-100291,2027-01-18 10:38,AG-LIM-01,admision,Envío admitido en agencia
+EV-000922,RS-100291,2027-01-18 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000923,RS-100291,2027-01-19 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-000924,RS-100291,2027-01-20 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-000925,RS-100291,2027-01-20 11:18,AG-AQP-01,entrega,Entregado al destinatario
+EV-000926,RS-100292,2027-01-08 10:18,AG-ICA-01,admision,Envío admitido en agencia
+EV-000927,RS-100292,2027-01-08 20:00,AG-ICA-01,salida,Sale hacia la agencia de destino
+EV-000928,RS-100292,2027-01-11 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000929,RS-100292,2027-01-12 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000930,RS-100292,2027-01-12 15:18,AG-LIM-01,entrega,Entregado al destinatario
+EV-000931,RS-100293,2027-01-11 10:37,AG-TRU-01,admision,Envío admitido en agencia
+EV-000932,RS-100293,2027-01-11 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000933,RS-100293,2027-01-14 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000934,RS-100293,2027-01-19 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000935,RS-100293,2027-01-19 17:56,AG-LIM-02,entrega,Entregado al destinatario
+EV-000936,RS-100294,2027-01-05 10:53,AG-TRU-01,admision,Envío admitido en agencia
+EV-000937,RS-100294,2027-01-05 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000938,RS-100294,2027-01-10 07:00,AG-PUN-01,llegada,Llega a la agencia de destino
+EV-000939,RS-100294,2027-01-11 09:00,AG-PUN-01,en_reparto,Sale a reparto
+EV-000940,RS-100294,2027-01-11 13:59,AG-PUN-01,entrega,Entregado al destinatario
+EV-000941,RS-100295,2027-01-11 10:29,AG-PIU-01,admision,Envío admitido en agencia
+EV-000942,RS-100295,2027-01-11 20:00,AG-PIU-01,salida,Sale hacia la agencia de destino
+EV-000943,RS-100295,2027-01-14 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000944,RS-100296,2027-01-19 10:27,AG-LIM-01,admision,Envío admitido en agencia
+EV-000945,RS-100296,2027-01-19 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000946,RS-100296,2027-01-20 07:00,AG-HYO-01,llegada,Llega a la agencia de destino
+EV-000947,RS-100296,2027-01-21 09:00,AG-HYO-01,en_reparto,Sale a reparto
+EV-000948,RS-100296,2027-01-21 16:31,AG-HYO-01,entrega,Entregado al destinatario
+EV-000949,RS-100297,2027-01-13 10:10,AG-CIX-01,admision,Envío admitido en agencia
+EV-000950,RS-100297,2027-01-13 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-000951,RS-100297,2027-01-18 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-000952,RS-100297,2027-01-22 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-000953,RS-100297,2027-01-22 17:49,AG-AQP-01,entrega,Entregado al destinatario
+EV-000954,RS-100298,2027-01-11 10:11,AG-CIX-01,admision,Envío admitido en agencia
+EV-000955,RS-100298,2027-01-11 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-000956,RS-100298,2027-01-14 07:00,AG-CUS-01,llegada,Llega a la agencia de destino
+EV-000957,RS-100298,2027-01-15 09:00,AG-CUS-01,en_reparto,Sale a reparto
+EV-000958,RS-100298,2027-01-15 16:14,AG-CUS-01,entrega,Entregado al destinatario
+EV-000959,RS-100299,2027-01-12 10:53,AG-LIM-01,admision,Envío admitido en agencia
+EV-000960,RS-100299,2027-01-12 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000961,RS-100299,2027-01-13 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000962,RS-100299,2027-01-13 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000963,RS-100299,2027-01-13 11:21,AG-LIM-02,entrega,Entregado al destinatario
+EV-000964,RS-100300,2027-01-07 10:07,AG-AQP-01,admision,Envío admitido en agencia
+EV-000965,RS-100300,2027-01-07 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-000966,RS-100300,2027-01-12 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-000967,RS-100300,2027-01-21 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-000968,RS-100300,2027-01-21 13:56,AG-LIM-02,entrega,Entregado al destinatario
+EV-000969,RS-100301,2027-01-11 10:54,AG-TRU-01,admision,Envío admitido en agencia
+EV-000970,RS-100301,2027-01-11 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000971,RS-100301,2027-01-12 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000972,RS-100301,2027-01-18 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000973,RS-100301,2027-01-18 14:13,AG-LIM-01,entrega,Entregado al destinatario
+EV-000974,RS-100302,2027-01-18 10:31,AG-LIM-01,admision,Envío admitido en agencia
+EV-000975,RS-100302,2027-01-18 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-000976,RS-100302,2027-01-19 07:00,AG-ICA-01,llegada,Llega a la agencia de destino
+EV-000977,RS-100302,2027-01-20 09:00,AG-ICA-01,en_reparto,Sale a reparto
+EV-000978,RS-100302,2027-01-20 16:28,AG-ICA-01,entrega,Entregado al destinatario
+EV-000979,RS-100303,2027-01-18 10:54,AG-LIM-02,admision,Envío admitido en agencia
+EV-000980,RS-100303,2027-01-18 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000981,RS-100303,2027-01-19 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-000982,RS-100303,2027-01-19 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-000983,RS-100303,2027-01-19 13:02,AG-LIM-01,entrega,Entregado al destinatario
+EV-000984,RS-100304,2027-01-18 10:12,AG-LIM-02,admision,Envío admitido en agencia
+EV-000985,RS-100304,2027-01-18 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000986,RS-100304,2027-01-19 07:00,AG-ICA-01,llegada,Llega a la agencia de destino
+EV-000987,RS-100304,2027-01-19 09:00,AG-ICA-01,en_reparto,Sale a reparto
+EV-000988,RS-100305,2027-01-13 10:46,AG-TRU-01,admision,Envío admitido en agencia
+EV-000989,RS-100305,2027-01-13 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-000990,RS-100305,2027-01-14 07:00,AG-CUS-01,llegada,Llega a la agencia de destino
+EV-000991,RS-100305,2027-01-15 09:00,AG-CUS-01,en_reparto,Sale a reparto
+EV-000992,RS-100305,2027-01-15 11:06,AG-CUS-01,entrega,Entregado al destinatario
+EV-000993,RS-100306,2027-01-12 10:40,AG-IQT-01,admision,Envío admitido en agencia
+EV-000994,RS-100306,2027-01-12 20:00,AG-IQT-01,salida,Sale hacia la agencia de destino
+EV-000995,RS-100306,2027-01-14 07:00,AG-HYO-01,llegada,Llega a la agencia de destino
+EV-000996,RS-100307,2027-01-18 10:20,AG-LIM-02,admision,Envío admitido en agencia
+EV-000997,RS-100307,2027-01-18 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-000998,RS-100307,2027-01-19 07:00,AG-ICA-01,llegada,Llega a la agencia de destino
+EV-000999,RS-100307,2027-01-19 09:00,AG-ICA-01,en_reparto,Sale a reparto
+EV-001000,RS-100307,2027-01-19 13:30,AG-ICA-01,entrega,Entregado al destinatario
+EV-001001,RS-100308,2027-01-06 10:55,AG-CUS-01,admision,Envío admitido en agencia
+EV-001002,RS-100308,2027-01-06 20:00,AG-CUS-01,salida,Sale hacia la agencia de destino
+EV-001003,RS-100308,2027-01-07 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-001004,RS-100308,2027-01-08 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-001005,RS-100308,2027-01-08 16:25,AG-LIM-01,entrega,Entregado al destinatario
+EV-001006,RS-100309,2027-01-19 10:18,AG-CIX-01,admision,Envío admitido en agencia
+EV-001007,RS-100309,2027-01-19 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-001008,RS-100310,2027-01-08 10:27,AG-LIM-02,admision,Envío admitido en agencia
+EV-001009,RS-100310,2027-01-08 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-001010,RS-100310,2027-01-11 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-001011,RS-100310,2027-01-11 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-001012,RS-100310,2027-01-11 13:30,AG-LIM-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-001013,RS-100310,2027-01-12 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-001014,RS-100310,2027-01-12 13:30,AG-LIM-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-001015,RS-100310,2027-01-12 18:00,AG-LIM-01,custodia,En custodia en agencia por 7 días calendario: espera retiro
+EV-001016,RS-100311,2027-01-11 10:28,AG-CIX-01,admision,Envío admitido en agencia
+EV-001017,RS-100311,2027-01-11 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-001018,RS-100311,2027-01-12 07:00,AG-PIU-01,llegada,Llega a la agencia de destino
+EV-001019,RS-100311,2027-01-13 09:00,AG-PIU-01,en_reparto,Sale a reparto
+EV-001020,RS-100311,2027-01-13 17:36,AG-PIU-01,entrega,Entregado al destinatario
+EV-001021,RS-100312,2027-01-13 10:38,AG-TRU-01,admision,Envío admitido en agencia
+EV-001022,RS-100312,2027-01-13 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-001023,RS-100312,2027-01-18 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-001024,RS-100312,2027-01-19 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-001025,RS-100312,2027-01-19 15:56,AG-LIM-02,entrega,Entregado al destinatario
+EV-001026,RS-100313,2027-01-11 10:06,AG-CIX-01,admision,Envío admitido en agencia
+EV-001027,RS-100313,2027-01-11 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-001028,RS-100313,2027-01-14 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-001029,RS-100313,2027-01-15 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-001030,RS-100314,2027-01-06 10:01,AG-AQP-01,admision,Envío admitido en agencia
+EV-001031,RS-100314,2027-01-06 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-001032,RS-100314,2027-01-11 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-001033,RS-100314,2027-01-14 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-001034,RS-100314,2027-01-14 11:21,AG-LIM-02,entrega,Entregado al destinatario
+EV-001035,RS-100315,2027-01-07 10:19,AG-LIM-02,admision,Envío admitido en agencia
+EV-001036,RS-100315,2027-01-07 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-001037,RS-100315,2027-01-12 07:00,AG-TRU-01,llegada,Llega a la agencia de destino
+EV-001038,RS-100315,2027-01-13 09:00,AG-TRU-01,en_reparto,Sale a reparto
+EV-001039,RS-100315,2027-01-13 13:30,AG-TRU-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-001040,RS-100315,2027-01-14 09:00,AG-TRU-01,en_reparto,Sale a reparto
+EV-001041,RS-100315,2027-01-14 13:30,AG-TRU-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-001042,RS-100315,2027-01-14 18:00,AG-TRU-01,custodia,En custodia en agencia por 7 días calendario: espera retiro
+EV-001043,RS-100316,2027-01-14 10:35,AG-TRU-01,admision,Envío admitido en agencia
+EV-001044,RS-100316,2027-01-14 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-001045,RS-100316,2027-01-17 07:00,AG-CUS-01,llegada,Llega a la agencia de destino
+EV-001046,RS-100316,2027-01-18 09:00,AG-CUS-01,en_reparto,Sale a reparto
+EV-001047,RS-100316,2027-01-18 11:55,AG-CUS-01,entrega,Entregado al destinatario
+EV-001048,RS-100317,2027-01-07 10:49,AG-AQP-01,admision,Envío admitido en agencia
+EV-001049,RS-100317,2027-01-07 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-001050,RS-100317,2027-01-12 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-001051,RS-100317,2027-01-13 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-001052,RS-100317,2027-01-13 13:30,AG-LIM-02,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-001053,RS-100317,2027-01-14 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-001054,RS-100317,2027-01-14 13:30,AG-LIM-02,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-001055,RS-100317,2027-01-14 18:00,AG-LIM-02,custodia,En custodia en agencia por 7 días calendario: espera retiro
+EV-001056,RS-100318,2027-01-05 10:43,AG-AQP-01,admision,Envío admitido en agencia
+EV-001057,RS-100318,2027-01-05 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-001058,RS-100318,2027-01-10 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-001059,RS-100318,2027-01-15 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-001060,RS-100318,2027-01-15 16:21,AG-LIM-02,entrega,Entregado al destinatario
+EV-001061,RS-100319,2027-01-06 10:45,AG-TRU-01,admision,Envío admitido en agencia
+EV-001062,RS-100319,2027-01-06 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-001063,RS-100319,2027-01-11 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-001064,RS-100319,2027-01-12 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-001065,RS-100319,2027-01-12 11:05,AG-LIM-01,entrega,Entregado al destinatario
+EV-001066,RS-100320,2027-01-11 10:05,AG-LIM-02,admision,Envío admitido en agencia
+EV-001067,RS-100320,2027-01-11 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-001068,RS-100320,2027-01-12 07:00,AG-TRU-01,llegada,Llega a la agencia de destino
+EV-001069,RS-100320,2027-01-18 09:00,AG-TRU-01,en_reparto,Sale a reparto
+EV-001070,RS-100320,2027-01-18 16:13,AG-TRU-01,entrega,Entregado al destinatario
+EV-001071,RS-100321,2027-01-15 10:58,AG-TRU-01,admision,Envío admitido en agencia
+EV-001072,RS-100321,2027-01-15 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-001073,RS-100321,2027-01-20 07:00,AG-CUS-01,llegada,Llega a la agencia de destino
+EV-001074,RS-100321,2027-01-21 09:00,AG-CUS-01,en_reparto,Sale a reparto
+EV-001075,RS-100321,2027-01-21 13:30,AG-CUS-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-001076,RS-100321,2027-01-22 09:00,AG-CUS-01,en_reparto,Sale a reparto
+EV-001077,RS-100321,2027-01-22 13:30,AG-CUS-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-001078,RS-100322,2027-01-18 10:02,AG-LIM-02,admision,Envío admitido en agencia
+EV-001079,RS-100322,2027-01-18 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-001080,RS-100322,2027-01-21 07:00,AG-CUS-01,llegada,Llega a la agencia de destino
+EV-001081,RS-100322,2027-01-22 09:00,AG-CUS-01,en_reparto,Sale a reparto
+EV-001082,RS-100322,2027-01-22 15:43,AG-CUS-01,entrega,Entregado al destinatario
+EV-001083,RS-100323,2027-01-15 10:56,AG-LIM-01,admision,Envío admitido en agencia
+EV-001084,RS-100323,2027-01-15 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-001085,RS-100324,2027-01-07 10:22,AG-LIM-02,admision,Envío admitido en agencia
+EV-001086,RS-100324,2027-01-07 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-001087,RS-100324,2027-01-12 07:00,AG-TCQ-01,llegada,Llega a la agencia de destino
+EV-001088,RS-100324,2027-01-13 09:00,AG-TCQ-01,en_reparto,Sale a reparto
+EV-001089,RS-100324,2027-01-13 11:14,AG-TCQ-01,entrega,Entregado al destinatario
+EV-001090,RS-100325,2027-01-08 10:50,AG-LIM-01,admision,Envío admitido en agencia
+EV-001091,RS-100325,2027-01-08 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-001092,RS-100325,2027-01-11 07:00,AG-ICA-01,llegada,Llega a la agencia de destino
+EV-001093,RS-100325,2027-01-12 09:00,AG-ICA-01,en_reparto,Sale a reparto
+EV-001094,RS-100325,2027-01-12 16:19,AG-ICA-01,entrega,Entregado al destinatario
+EV-001095,RS-100326,2027-01-18 10:23,AG-LIM-02,admision,Envío admitido en agencia
+EV-001096,RS-100326,2027-01-18 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-001097,RS-100326,2027-01-21 07:00,AG-PUN-01,llegada,Llega a la agencia de destino
+EV-001098,RS-100326,2027-01-22 09:00,AG-PUN-01,en_reparto,Sale a reparto
+EV-001099,RS-100326,2027-01-22 16:16,AG-PUN-01,entrega,Entregado al destinatario
+EV-001100,RS-100327,2027-01-14 10:48,AG-LIM-01,admision,Envío admitido en agencia
+EV-001101,RS-100327,2027-01-14 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-001102,RS-100327,2027-01-15 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-001103,RS-100327,2027-01-15 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-001104,RS-100327,2027-01-15 16:19,AG-LIM-01,entrega,Entregado al destinatario
+EV-001105,RS-100328,2027-01-08 10:57,AG-CUS-01,admision,Envío admitido en agencia
+EV-001106,RS-100328,2027-01-08 20:00,AG-CUS-01,salida,Sale hacia la agencia de destino
+EV-001107,RS-100328,2027-01-11 07:00,AG-TCQ-01,llegada,Llega a la agencia de destino
+EV-001108,RS-100328,2027-01-12 09:00,AG-TCQ-01,en_reparto,Sale a reparto
+EV-001109,RS-100328,2027-01-12 12:29,AG-TCQ-01,entrega,Entregado al destinatario
+EV-001110,RS-100329,2027-01-18 10:18,AG-AQP-01,admision,Envío admitido en agencia
+EV-001111,RS-100329,2027-01-18 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-001112,RS-100329,2027-01-19 07:00,AG-TCQ-01,llegada,Llega a la agencia de destino
+EV-001113,RS-100329,2027-01-20 09:00,AG-TCQ-01,en_reparto,Sale a reparto
+EV-001114,RS-100329,2027-01-20 12:11,AG-TCQ-01,entrega,Entregado al destinatario
+EV-001115,RS-100330,2027-01-19 10:12,AG-PUN-01,admision,Envío admitido en agencia
+EV-001116,RS-100330,2027-01-19 20:00,AG-PUN-01,salida,Sale hacia la agencia de destino
+EV-001117,RS-100331,2027-01-20 10:11,AG-CUS-01,admision,Envío admitido en agencia
+EV-001118,RS-100331,2027-01-20 20:00,AG-CUS-01,salida,Sale hacia la agencia de destino
+EV-001119,RS-100332,2027-01-12 10:21,AG-HYO-01,admision,Envío admitido en agencia
+EV-001120,RS-100332,2027-01-12 20:00,AG-HYO-01,salida,Sale hacia la agencia de destino
+EV-001121,RS-100332,2027-01-13 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-001122,RS-100332,2027-01-14 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-001123,RS-100332,2027-01-14 12:57,AG-LIM-01,entrega,Entregado al destinatario
+EV-001124,RS-100333,2027-01-18 10:07,AG-LIM-01,admision,Envío admitido en agencia
+EV-001125,RS-100333,2027-01-18 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-001126,RS-100333,2027-01-21 07:00,AG-CUS-01,llegada,Llega a la agencia de destino
+EV-001127,RS-100333,2027-01-22 09:00,AG-CUS-01,en_reparto,Sale a reparto
+EV-001128,RS-100334,2027-01-14 10:00,AG-AQP-01,admision,Envío admitido en agencia
+EV-001129,RS-100334,2027-01-14 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-001130,RS-100334,2027-01-17 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-001131,RS-100334,2027-01-18 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-001132,RS-100334,2027-01-18 17:22,AG-LIM-02,entrega,Entregado al destinatario
+EV-001133,RS-100335,2027-01-13 10:37,AG-CUS-01,admision,Envío admitido en agencia
+EV-001134,RS-100335,2027-01-13 20:00,AG-CUS-01,salida,Sale hacia la agencia de destino
+EV-001135,RS-100335,2027-01-18 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-001136,RS-100336,2027-01-20 10:18,AG-CIX-01,admision,Envío admitido en agencia
+EV-001137,RS-100336,2027-01-20 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-001138,RS-100336,2027-01-21 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-001139,RS-100336,2027-01-22 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-001140,RS-100337,2027-01-18 10:23,AG-LIM-02,admision,Envío admitido en agencia
+EV-001141,RS-100337,2027-01-18 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-001142,RS-100337,2027-01-19 07:00,AG-ICA-01,llegada,Llega a la agencia de destino
+EV-001143,RS-100337,2027-01-21 09:00,AG-ICA-01,en_reparto,Sale a reparto
+EV-001144,RS-100337,2027-01-21 15:44,AG-ICA-01,entrega,Entregado al destinatario
+EV-001145,RS-100338,2027-01-19 10:36,AG-TRU-01,admision,Envío admitido en agencia
+EV-001146,RS-100338,2027-01-19 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-001147,RS-100338,2027-01-20 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-001148,RS-100338,2027-01-21 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-001149,RS-100338,2027-01-21 11:16,AG-LIM-02,entrega,Entregado al destinatario
+EV-001150,RS-100339,2027-01-08 10:29,AG-TRU-01,admision,Envío admitido en agencia
+EV-001151,RS-100339,2027-01-08 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-001152,RS-100339,2027-01-13 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-001153,RS-100339,2027-01-14 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-001154,RS-100339,2027-01-14 13:30,AG-LIM-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-001155,RS-100339,2027-01-15 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-001156,RS-100339,2027-01-15 17:48,AG-LIM-01,entrega,Entregado al destinatario
+EV-001157,RS-100340,2027-01-18 10:54,AG-LIM-01,admision,Envío admitido en agencia
+EV-001158,RS-100340,2027-01-18 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-001159,RS-100340,2027-01-19 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-001160,RS-100340,2027-01-19 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-001161,RS-100340,2027-01-19 12:00,AG-LIM-01,entrega,Entregado al destinatario
+EV-001162,RS-100341,2027-01-18 10:42,AG-LIM-02,admision,Envío admitido en agencia
+EV-001163,RS-100341,2027-01-18 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-001164,RS-100341,2027-01-19 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-001165,RS-100341,2027-01-20 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-001166,RS-100341,2027-01-20 12:55,AG-LIM-02,entrega,Entregado al destinatario
+EV-001167,RS-100342,2027-01-18 10:08,AG-TRU-01,admision,Envío admitido en agencia
+EV-001168,RS-100342,2027-01-18 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-001169,RS-100342,2027-01-19 07:00,AG-TRU-01,llegada,Llega a la agencia de destino
+EV-001170,RS-100342,2027-01-19 09:00,AG-TRU-01,en_reparto,Sale a reparto
+EV-001171,RS-100342,2027-01-19 13:30,AG-TRU-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-001172,RS-100342,2027-01-20 09:00,AG-TRU-01,en_reparto,Sale a reparto
+EV-001173,RS-100342,2027-01-20 13:30,AG-TRU-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-001174,RS-100342,2027-01-20 18:00,AG-TRU-01,custodia,En custodia en agencia por 7 días calendario: espera retiro
+EV-001175,RS-100343,2027-01-07 10:25,AG-AQP-01,admision,Envío admitido en agencia
+EV-001176,RS-100343,2027-01-07 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-001177,RS-100343,2027-01-11 07:00,AG-IQT-01,llegada,Llega a la agencia de destino
+EV-001178,RS-100343,2027-01-12 09:00,AG-IQT-01,en_reparto,Sale a reparto
+EV-001179,RS-100344,2027-01-14 10:12,AG-LIM-01,admision,Envío admitido en agencia
+EV-001180,RS-100344,2027-01-14 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-001181,RS-100344,2027-01-15 07:00,AG-HYO-01,llegada,Llega a la agencia de destino
+EV-001182,RS-100344,2027-01-15 09:00,AG-HYO-01,en_reparto,Sale a reparto
+EV-001183,RS-100344,2027-01-15 15:13,AG-HYO-01,entrega,Entregado al destinatario
+EV-001184,RS-100345,2027-01-14 10:14,AG-LIM-02,admision,Envío admitido en agencia
+EV-001185,RS-100345,2027-01-14 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-001186,RS-100345,2027-01-17 07:00,AG-TRU-01,llegada,Llega a la agencia de destino
+EV-001187,RS-100345,2027-01-18 09:00,AG-TRU-01,en_reparto,Sale a reparto
+EV-001188,RS-100345,2027-01-18 13:17,AG-TRU-01,entrega,Entregado al destinatario
+EV-001189,RS-100346,2027-01-12 10:17,AG-LIM-02,admision,Envío admitido en agencia
+EV-001190,RS-100346,2027-01-12 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-001191,RS-100346,2027-01-17 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-001192,RS-100346,2027-01-21 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-001193,RS-100346,2027-01-21 11:48,AG-AQP-01,entrega,Entregado al destinatario
+EV-001194,RS-100347,2027-01-06 10:38,AG-LIM-01,admision,Envío admitido en agencia
+EV-001195,RS-100347,2027-01-06 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-001196,RS-100347,2027-01-11 07:00,AG-PUN-01,llegada,Llega a la agencia de destino
+EV-001197,RS-100347,2027-01-12 09:00,AG-PUN-01,en_reparto,Sale a reparto
+EV-001198,RS-100347,2027-01-12 12:25,AG-PUN-01,entrega,Entregado al destinatario
+EV-001199,RS-100348,2027-01-08 10:27,AG-ICA-01,admision,Envío admitido en agencia
+EV-001200,RS-100348,2027-01-08 20:00,AG-ICA-01,salida,Sale hacia la agencia de destino
+EV-001201,RS-100348,2027-01-13 07:00,AG-PIU-01,llegada,Llega a la agencia de destino
+EV-001202,RS-100348,2027-01-14 09:00,AG-PIU-01,en_reparto,Sale a reparto
+EV-001203,RS-100348,2027-01-14 17:21,AG-PIU-01,entrega,Entregado al destinatario
+EV-001204,RS-100349,2027-01-11 10:51,AG-PUN-01,admision,Envío admitido en agencia
+EV-001205,RS-100349,2027-01-11 20:00,AG-PUN-01,salida,Sale hacia la agencia de destino
+EV-001206,RS-100349,2027-01-14 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-001207,RS-100349,2027-01-15 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-001208,RS-100349,2027-01-15 13:30,AG-LIM-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-001209,RS-100349,2027-01-18 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-001210,RS-100349,2027-01-18 13:30,AG-LIM-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-001211,RS-100349,2027-01-18 18:00,AG-LIM-01,custodia,En custodia en agencia por 7 días calendario: espera retiro
+EV-001212,RS-100350,2027-01-11 10:25,AG-PUN-01,admision,Envío admitido en agencia
+EV-001213,RS-100350,2027-01-11 20:00,AG-PUN-01,salida,Sale hacia la agencia de destino
+EV-001214,RS-100350,2027-01-14 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-001215,RS-100350,2027-01-15 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-001216,RS-100350,2027-01-15 14:05,AG-LIM-01,entrega,Entregado al destinatario
+EV-001217,RS-100350,2027-01-16 10:00,AG-LIM-01,incidencia,Destinatario reporta daño en el contenido
+EV-001218,RS-100351,2027-01-08 10:27,AG-TRU-01,admision,Envío admitido en agencia
+EV-001219,RS-100351,2027-01-08 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-001220,RS-100351,2027-01-13 07:00,AG-ICA-01,llegada,Llega a la agencia de destino
+EV-001221,RS-100351,2027-01-14 09:00,AG-ICA-01,en_reparto,Sale a reparto
+EV-001222,RS-100351,2027-01-14 11:21,AG-ICA-01,entrega,Entregado al destinatario
+EV-001223,RS-100352,2027-01-12 10:59,AG-CIX-01,admision,Envío admitido en agencia
+EV-001224,RS-100352,2027-01-12 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-001225,RS-100352,2027-01-17 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-001226,RS-100352,2027-01-18 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-001227,RS-100352,2027-01-18 14:26,AG-LIM-02,entrega,Entregado al destinatario
+EV-001228,RS-100353,2027-01-07 10:13,AG-AQP-01,admision,Envío admitido en agencia
+EV-001229,RS-100353,2027-01-07 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-001230,RS-100353,2027-01-11 07:00,AG-IQT-01,llegada,Llega a la agencia de destino
+EV-001231,RS-100353,2027-01-12 09:00,AG-IQT-01,en_reparto,Sale a reparto
+EV-001232,RS-100353,2027-01-12 13:20,AG-IQT-01,entrega,Entregado al destinatario
+EV-001233,RS-100354,2027-01-11 10:32,AG-LIM-02,admision,Envío admitido en agencia
+EV-001234,RS-100354,2027-01-11 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-001235,RS-100354,2027-01-12 07:00,AG-HYO-01,llegada,Llega a la agencia de destino
+EV-001236,RS-100354,2027-01-15 09:00,AG-HYO-01,en_reparto,Sale a reparto
+EV-001237,RS-100354,2027-01-15 12:47,AG-HYO-01,entrega,Entregado al destinatario
+EV-001238,RS-100355,2027-01-13 10:08,AG-LIM-02,admision,Envío admitido en agencia
+EV-001239,RS-100355,2027-01-13 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-001240,RS-100355,2027-01-14 07:00,AG-HYO-01,llegada,Llega a la agencia de destino
+EV-001241,RS-100355,2027-01-14 09:00,AG-HYO-01,en_reparto,Sale a reparto
+EV-001242,RS-100355,2027-01-14 13:30,AG-HYO-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-001243,RS-100355,2027-01-15 09:00,AG-HYO-01,en_reparto,Sale a reparto
+EV-001244,RS-100355,2027-01-15 12:57,AG-HYO-01,entrega,Entregado al destinatario
+EV-001245,RS-100356,2027-01-18 10:54,AG-LIM-02,admision,Envío admitido en agencia
+EV-001246,RS-100356,2027-01-18 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-001247,RS-100356,2027-01-19 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-001248,RS-100356,2027-01-19 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-001249,RS-100357,2027-01-15 10:39,AG-LIM-02,admision,Envío admitido en agencia
+EV-001250,RS-100357,2027-01-15 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-001251,RS-100357,2027-01-20 07:00,AG-TCQ-01,llegada,Llega a la agencia de destino
+EV-001252,RS-100357,2027-01-21 09:00,AG-TCQ-01,en_reparto,Sale a reparto
+EV-001253,RS-100357,2027-01-21 13:30,AG-TCQ-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-001254,RS-100357,2027-01-22 09:00,AG-TCQ-01,en_reparto,Sale a reparto
+EV-001255,RS-100357,2027-01-22 13:30,AG-TCQ-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-001256,RS-100357,2027-01-22 18:00,AG-TCQ-01,custodia,En custodia en agencia por 7 días calendario: espera retiro
+EV-001257,RS-100358,2027-01-14 10:13,AG-CIX-01,admision,Envío admitido en agencia
+EV-001258,RS-100358,2027-01-14 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-001259,RS-100358,2027-01-17 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-001260,RS-100358,2027-01-18 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-001261,RS-100358,2027-01-18 11:12,AG-LIM-01,entrega,Entregado al destinatario
+EV-001262,RS-100359,2027-01-11 10:15,AG-LIM-01,admision,Envío admitido en agencia
+EV-001263,RS-100359,2027-01-11 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-001264,RS-100359,2027-01-12 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-001265,RS-100359,2027-01-15 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-001266,RS-100359,2027-01-15 17:20,AG-LIM-01,entrega,Entregado al destinatario
+EV-001267,RS-100360,2027-01-18 10:28,AG-TRU-01,admision,Envío admitido en agencia
+EV-001268,RS-100360,2027-01-18 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-001269,RS-100360,2027-01-21 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-001270,RS-100361,2027-01-08 10:16,AG-LIM-01,admision,Envío admitido en agencia
+EV-001271,RS-100361,2027-01-08 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-001272,RS-100361,2027-01-11 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-001273,RS-100361,2027-01-11 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-001274,RS-100361,2027-01-11 12:05,AG-LIM-02,entrega,Entregado al destinatario
+EV-001275,RS-100362,2027-01-18 10:44,AG-PUN-01,admision,Envío admitido en agencia
+EV-001276,RS-100362,2027-01-18 20:00,AG-PUN-01,salida,Sale hacia la agencia de destino
+EV-001277,RS-100362,2027-01-19 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-001278,RS-100362,2027-01-20 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-001279,RS-100362,2027-01-20 14:03,AG-LIM-02,entrega,Entregado al destinatario
+EV-001280,RS-100363,2027-01-06 10:01,AG-LIM-02,admision,Envío admitido en agencia
+EV-001281,RS-100363,2027-01-06 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-001282,RS-100363,2027-01-07 07:00,AG-ICA-01,llegada,Llega a la agencia de destino
+EV-001283,RS-100363,2027-01-08 09:00,AG-ICA-01,en_reparto,Sale a reparto
+EV-001284,RS-100363,2027-01-08 17:48,AG-ICA-01,entrega,Entregado al destinatario
+EV-001285,RS-100363,2027-01-09 10:00,AG-ICA-01,incidencia,Destinatario reporta daño en el contenido
+EV-001286,RS-100364,2027-01-11 10:26,AG-AQP-01,admision,Envío admitido en agencia
+EV-001287,RS-100364,2027-01-11 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-001288,RS-100364,2027-01-14 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-001289,RS-100364,2027-01-21 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-001290,RS-100364,2027-01-21 13:58,AG-LIM-02,entrega,Entregado al destinatario
+EV-001291,RS-100365,2027-01-18 10:36,AG-CIX-01,admision,Envío admitido en agencia
+EV-001292,RS-100365,2027-01-18 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-001293,RS-100365,2027-01-19 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-001294,RS-100366,2027-01-05 10:53,AG-AQP-01,admision,Envío admitido en agencia
+EV-001295,RS-100366,2027-01-05 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-001296,RS-100366,2027-01-10 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-001297,RS-100366,2027-01-11 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-001298,RS-100366,2027-01-11 14:25,AG-LIM-01,entrega,Entregado al destinatario
+EV-001299,RS-100367,2027-01-21 10:39,AG-CIX-01,admision,Envío admitido en agencia
+EV-001300,RS-100367,2027-01-21 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-001301,RS-100368,2027-01-18 10:53,AG-CIX-01,admision,Envío admitido en agencia
+EV-001302,RS-100368,2027-01-18 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-001303,RS-100368,2027-01-19 07:00,AG-CIX-01,llegada,Llega a la agencia de destino
+EV-001304,RS-100368,2027-01-19 09:00,AG-CIX-01,en_reparto,Sale a reparto
+EV-001305,RS-100368,2027-01-19 16:32,AG-CIX-01,entrega,Entregado al destinatario
+EV-001306,RS-100369,2027-01-12 10:32,AG-TRU-01,admision,Envío admitido en agencia
+EV-001307,RS-100369,2027-01-12 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-001308,RS-100369,2027-01-13 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-001309,RS-100369,2027-01-14 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-001310,RS-100369,2027-01-14 13:27,AG-AQP-01,entrega,Entregado al destinatario
+EV-001311,RS-100370,2027-01-18 10:04,AG-CIX-01,admision,Envío admitido en agencia
+EV-001312,RS-100370,2027-01-18 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-001313,RS-100370,2027-01-19 07:00,AG-CIX-01,llegada,Llega a la agencia de destino
+EV-001314,RS-100370,2027-01-19 09:00,AG-CIX-01,en_reparto,Sale a reparto
+EV-001315,RS-100370,2027-01-19 15:20,AG-CIX-01,entrega,Entregado al destinatario
+EV-001316,RS-100371,2027-01-11 10:50,AG-IQT-01,admision,Envío admitido en agencia
+EV-001317,RS-100371,2027-01-11 20:00,AG-IQT-01,salida,Sale hacia la agencia de destino
+EV-001318,RS-100371,2027-01-18 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-001319,RS-100371,2027-01-19 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-001320,RS-100371,2027-01-19 14:08,AG-LIM-02,entrega,Entregado al destinatario
+EV-001321,RS-100372,2027-01-14 10:20,AG-TCQ-01,admision,Envío admitido en agencia
+EV-001322,RS-100372,2027-01-14 20:00,AG-TCQ-01,salida,Sale hacia la agencia de destino
+EV-001323,RS-100372,2027-01-19 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-001324,RS-100372,2027-01-20 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-001325,RS-100372,2027-01-20 14:55,AG-LIM-01,entrega,Entregado al destinatario
+EV-001326,RS-100373,2027-01-06 10:01,AG-TCQ-01,admision,Envío admitido en agencia
+EV-001327,RS-100373,2027-01-06 20:00,AG-TCQ-01,salida,Sale hacia la agencia de destino
+EV-001328,RS-100373,2027-01-11 07:00,AG-CIX-01,llegada,Llega a la agencia de destino
+EV-001329,RS-100373,2027-01-12 09:00,AG-CIX-01,en_reparto,Sale a reparto
+EV-001330,RS-100373,2027-01-12 13:30,AG-CIX-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-001331,RS-100373,2027-01-13 09:00,AG-CIX-01,en_reparto,Sale a reparto
+EV-001332,RS-100373,2027-01-13 13:30,AG-CIX-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-001333,RS-100373,2027-01-13 18:00,AG-CIX-01,custodia,En custodia en agencia por 7 días calendario: espera retiro
+EV-001334,RS-100374,2027-01-18 10:16,AG-LIM-02,admision,Envío admitido en agencia
+EV-001335,RS-100374,2027-01-18 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-001336,RS-100374,2027-01-21 07:00,AG-PIU-01,llegada,Llega a la agencia de destino
+EV-001337,RS-100374,2027-01-22 09:00,AG-PIU-01,en_reparto,Sale a reparto
+EV-001338,RS-100374,2027-01-22 14:57,AG-PIU-01,entrega,Entregado al destinatario
+EV-001339,RS-100375,2027-01-11 10:09,AG-LIM-02,admision,Envío admitido en agencia
+EV-001340,RS-100375,2027-01-11 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-001341,RS-100375,2027-01-14 07:00,AG-PIU-01,llegada,Llega a la agencia de destino
+EV-001342,RS-100375,2027-01-15 09:00,AG-PIU-01,en_reparto,Sale a reparto
+EV-001343,RS-100376,2027-01-20 10:48,AG-LIM-02,admision,Envío admitido en agencia
+EV-001344,RS-100376,2027-01-20 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-001345,RS-100376,2027-01-21 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-001346,RS-100376,2027-01-21 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-001347,RS-100376,2027-01-21 13:47,AG-LIM-02,entrega,Entregado al destinatario
+EV-001348,RS-100376,2027-01-22 10:00,AG-LIM-02,incidencia,Destinatario reporta daño en el contenido
+EV-001349,RS-100377,2027-01-12 10:18,AG-LIM-01,admision,Envío admitido en agencia
+EV-001350,RS-100377,2027-01-12 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-001351,RS-100377,2027-01-17 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-001352,RS-100377,2027-01-18 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-001353,RS-100377,2027-01-18 13:08,AG-AQP-01,entrega,Entregado al destinatario
+EV-001354,RS-100377,2027-01-19 10:00,AG-AQP-01,incidencia,Destinatario reporta daño en el contenido
+EV-001355,RS-100378,2027-01-11 10:10,AG-CIX-01,admision,Envío admitido en agencia
+EV-001356,RS-100378,2027-01-11 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-001357,RS-100378,2027-01-12 07:00,AG-PIU-01,llegada,Llega a la agencia de destino
+EV-001358,RS-100378,2027-01-12 09:00,AG-PIU-01,en_reparto,Sale a reparto
+EV-001359,RS-100378,2027-01-12 13:30,AG-PIU-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-001360,RS-100378,2027-01-13 09:00,AG-PIU-01,en_reparto,Sale a reparto
+EV-001361,RS-100378,2027-01-13 13:50,AG-PIU-01,entrega,Entregado al destinatario
+EV-001362,RS-100379,2027-01-11 10:31,AG-LIM-02,admision,Envío admitido en agencia
+EV-001363,RS-100379,2027-01-11 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-001364,RS-100379,2027-01-12 07:00,AG-TRU-01,llegada,Llega a la agencia de destino
+EV-001365,RS-100379,2027-01-13 09:00,AG-TRU-01,en_reparto,Sale a reparto
+EV-001366,RS-100379,2027-01-13 15:45,AG-TRU-01,entrega,Entregado al destinatario
+EV-001367,RS-100380,2027-01-08 10:45,AG-CIX-01,admision,Envío admitido en agencia
+EV-001368,RS-100380,2027-01-08 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-001369,RS-100380,2027-01-11 07:00,AG-PIU-01,llegada,Llega a la agencia de destino
+EV-001370,RS-100380,2027-01-12 09:00,AG-PIU-01,en_reparto,Sale a reparto
+EV-001371,RS-100380,2027-01-12 11:48,AG-PIU-01,entrega,Entregado al destinatario
+EV-001372,RS-100381,2027-01-12 10:45,AG-PIU-01,admision,Envío admitido en agencia
+EV-001373,RS-100381,2027-01-12 20:00,AG-PIU-01,salida,Sale hacia la agencia de destino
+EV-001374,RS-100381,2027-01-17 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-001375,RS-100381,2027-01-18 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-001376,RS-100381,2027-01-18 13:47,AG-LIM-02,entrega,Entregado al destinatario
+EV-001377,RS-100382,2027-01-19 10:15,AG-CIX-01,admision,Envío admitido en agencia
+EV-001378,RS-100382,2027-01-19 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-001379,RS-100383,2027-01-15 10:23,AG-TRU-01,admision,Envío admitido en agencia
+EV-001380,RS-100383,2027-01-15 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-001381,RS-100383,2027-01-18 07:00,AG-PIU-01,llegada,Llega a la agencia de destino
+EV-001382,RS-100383,2027-01-19 09:00,AG-PIU-01,en_reparto,Sale a reparto
+EV-001383,RS-100383,2027-01-19 12:57,AG-PIU-01,entrega,Entregado al destinatario
+EV-001384,RS-100384,2027-01-19 10:34,AG-HYO-01,admision,Envío admitido en agencia
+EV-001385,RS-100384,2027-01-19 20:00,AG-HYO-01,salida,Sale hacia la agencia de destino
+EV-001386,RS-100384,2027-01-20 07:00,AG-TRU-01,llegada,Llega a la agencia de destino
+EV-001387,RS-100384,2027-01-21 09:00,AG-TRU-01,en_reparto,Sale a reparto
+EV-001388,RS-100384,2027-01-21 16:48,AG-TRU-01,entrega,Entregado al destinatario
+EV-001389,RS-100385,2027-01-19 10:11,AG-TRU-01,admision,Envío admitido en agencia
+EV-001390,RS-100385,2027-01-19 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-001391,RS-100386,2027-01-18 10:17,AG-LIM-02,admision,Envío admitido en agencia
+EV-001392,RS-100386,2027-01-18 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-001393,RS-100386,2027-01-19 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-001394,RS-100386,2027-01-20 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-001395,RS-100387,2027-01-14 10:24,AG-LIM-01,admision,Envío admitido en agencia
+EV-001396,RS-100387,2027-01-14 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-001397,RS-100387,2027-01-15 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-001398,RS-100387,2027-01-15 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-001399,RS-100387,2027-01-15 17:35,AG-LIM-02,entrega,Entregado al destinatario
+EV-001400,RS-100388,2027-01-18 10:01,AG-PUN-01,admision,Envío admitido en agencia
+EV-001401,RS-100388,2027-01-18 20:00,AG-PUN-01,salida,Sale hacia la agencia de destino
+EV-001402,RS-100388,2027-01-21 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-001403,RS-100388,2027-01-22 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-001404,RS-100388,2027-01-22 11:15,AG-AQP-01,entrega,Entregado al destinatario
+EV-001405,RS-100389,2027-01-21 10:18,AG-IQT-01,admision,Envío admitido en agencia
+EV-001406,RS-100389,2027-01-21 20:00,AG-IQT-01,salida,Sale hacia la agencia de destino
+EV-001407,RS-100390,2027-01-12 10:05,AG-AQP-01,admision,Envío admitido en agencia
+EV-001408,RS-100390,2027-01-12 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-001409,RS-100390,2027-01-17 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-001410,RS-100390,2027-01-18 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-001411,RS-100390,2027-01-18 13:24,AG-LIM-01,entrega,Entregado al destinatario
+EV-001412,RS-100391,2027-01-06 10:28,AG-AQP-01,admision,Envío admitido en agencia
+EV-001413,RS-100391,2027-01-06 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-001414,RS-100391,2027-01-11 07:00,AG-ICA-01,llegada,Llega a la agencia de destino
+EV-001415,RS-100391,2027-01-13 09:00,AG-ICA-01,en_reparto,Sale a reparto
+EV-001416,RS-100391,2027-01-13 13:36,AG-ICA-01,entrega,Entregado al destinatario
+EV-001417,RS-100392,2027-01-18 10:38,AG-LIM-02,admision,Envío admitido en agencia
+EV-001418,RS-100392,2027-01-18 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-001419,RS-100392,2027-01-21 07:00,AG-PUN-01,llegada,Llega a la agencia de destino
+EV-001420,RS-100392,2027-01-22 09:00,AG-PUN-01,en_reparto,Sale a reparto
+EV-001421,RS-100392,2027-01-22 15:57,AG-PUN-01,entrega,Entregado al destinatario
+EV-001422,RS-100393,2027-01-07 10:08,AG-LIM-02,admision,Envío admitido en agencia
+EV-001423,RS-100393,2027-01-07 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-001424,RS-100393,2027-01-08 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-001425,RS-100393,2027-01-08 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-001426,RS-100393,2027-01-08 17:26,AG-LIM-01,entrega,Entregado al destinatario
+EV-001427,RS-100393,2027-01-09 10:00,AG-LIM-01,incidencia,Destinatario reporta daño en el contenido
+EV-001428,RS-100394,2027-01-07 10:10,AG-TRU-01,admision,Envío admitido en agencia
+EV-001429,RS-100394,2027-01-07 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-001430,RS-100394,2027-01-10 07:00,AG-CIX-01,llegada,Llega a la agencia de destino
+EV-001431,RS-100394,2027-01-11 09:00,AG-CIX-01,en_reparto,Sale a reparto
+EV-001432,RS-100394,2027-01-11 12:31,AG-CIX-01,entrega,Entregado al destinatario
+EV-001433,RS-100395,2027-01-15 10:10,AG-AQP-01,admision,Envío admitido en agencia
+EV-001434,RS-100395,2027-01-15 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-001435,RS-100395,2027-01-18 07:00,AG-CIX-01,llegada,Llega a la agencia de destino
+EV-001436,RS-100395,2027-01-19 09:00,AG-CIX-01,en_reparto,Sale a reparto
+EV-001437,RS-100395,2027-01-19 17:18,AG-CIX-01,entrega,Entregado al destinatario
+EV-001438,RS-100396,2027-01-12 10:33,AG-AQP-01,admision,Envío admitido en agencia
+EV-001439,RS-100396,2027-01-12 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-001440,RS-100396,2027-01-17 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-001441,RS-100396,2027-01-18 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-001442,RS-100396,2027-01-18 13:30,AG-LIM-02,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-001443,RS-100396,2027-01-19 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-001444,RS-100396,2027-01-19 15:15,AG-LIM-02,entrega,Entregado al destinatario
+EV-001445,RS-100397,2027-01-15 10:00,AG-PIU-01,admision,Envío admitido en agencia
+EV-001446,RS-100397,2027-01-15 20:00,AG-PIU-01,salida,Sale hacia la agencia de destino
+EV-001447,RS-100397,2027-01-17 07:00,AG-CIX-01,llegada,Llega a la agencia de destino
+EV-001448,RS-100397,2027-01-18 09:00,AG-CIX-01,en_reparto,Sale a reparto
+EV-001449,RS-100397,2027-01-18 13:30,AG-CIX-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-001450,RS-100397,2027-01-19 09:00,AG-CIX-01,en_reparto,Sale a reparto
+EV-001451,RS-100397,2027-01-19 14:42,AG-CIX-01,entrega,Entregado al destinatario
+EV-001452,RS-100398,2027-01-11 10:33,AG-LIM-02,admision,Envío admitido en agencia
+EV-001453,RS-100398,2027-01-11 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-001454,RS-100398,2027-01-12 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-001455,RS-100398,2027-01-18 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-001456,RS-100398,2027-01-18 15:04,AG-LIM-02,entrega,Entregado al destinatario
+EV-001457,RS-100399,2027-01-04 10:55,AG-AQP-01,admision,Envío admitido en agencia
+EV-001458,RS-100399,2027-01-04 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-001459,RS-100399,2027-01-05 07:00,AG-TCQ-01,llegada,Llega a la agencia de destino
+EV-001460,RS-100399,2027-01-06 09:00,AG-TCQ-01,en_reparto,Sale a reparto
+EV-001461,RS-100399,2027-01-06 15:07,AG-TCQ-01,entrega,Entregado al destinatario
+EV-001462,RS-100400,2027-01-06 10:31,AG-CUS-01,admision,Envío admitido en agencia
+EV-001463,RS-100400,2027-01-06 20:00,AG-CUS-01,salida,Sale hacia la agencia de destino
+EV-001464,RS-100400,2027-01-11 07:00,AG-TRU-01,llegada,Llega a la agencia de destino
+EV-001465,RS-100400,2027-01-12 09:00,AG-TRU-01,en_reparto,Sale a reparto
+EV-001466,RS-100400,2027-01-12 14:49,AG-TRU-01,entrega,Entregado al destinatario
+EV-001467,RS-100401,2027-01-12 10:17,AG-CUS-01,admision,Envío admitido en agencia
+EV-001468,RS-100401,2027-01-12 20:00,AG-CUS-01,salida,Sale hacia la agencia de destino
+EV-001469,RS-100401,2027-01-17 07:00,AG-ICA-01,llegada,Llega a la agencia de destino
+EV-001470,RS-100401,2027-01-18 09:00,AG-ICA-01,en_reparto,Sale a reparto
+EV-001471,RS-100401,2027-01-18 13:30,AG-ICA-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-001472,RS-100401,2027-01-19 09:00,AG-ICA-01,en_reparto,Sale a reparto
+EV-001473,RS-100401,2027-01-19 12:59,AG-ICA-01,entrega,Entregado al destinatario
+EV-001474,RS-100402,2027-01-15 10:38,AG-LIM-01,admision,Envío admitido en agencia
+EV-001475,RS-100402,2027-01-15 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-001476,RS-100402,2027-01-20 07:00,AG-PIU-01,llegada,Llega a la agencia de destino
+EV-001477,RS-100402,2027-01-21 09:00,AG-PIU-01,en_reparto,Sale a reparto
+EV-001478,RS-100402,2027-01-21 13:30,AG-PIU-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-001479,RS-100402,2027-01-22 09:00,AG-PIU-01,en_reparto,Sale a reparto
+EV-001480,RS-100402,2027-01-22 13:30,AG-PIU-01,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-001481,RS-100402,2027-01-22 18:00,AG-PIU-01,custodia,En custodia en agencia por 7 días calendario: espera retiro
+EV-001482,RS-100403,2027-01-11 10:50,AG-HYO-01,admision,Envío admitido en agencia
+EV-001483,RS-100403,2027-01-11 20:00,AG-HYO-01,salida,Sale hacia la agencia de destino
+EV-001484,RS-100403,2027-01-12 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-001485,RS-100403,2027-01-13 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-001486,RS-100403,2027-01-13 13:30,AG-LIM-02,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-001487,RS-100403,2027-01-14 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-001488,RS-100403,2027-01-14 13:30,AG-LIM-02,intento_fallido,Destinatario ausente: se dejó aviso de visita
+EV-001489,RS-100404,2027-01-06 10:50,AG-PIU-01,admision,Envío admitido en agencia
+EV-001490,RS-100404,2027-01-06 20:00,AG-PIU-01,salida,Sale hacia la agencia de destino
+EV-001491,RS-100404,2027-01-11 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-001492,RS-100404,2027-01-12 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-001493,RS-100404,2027-01-12 13:37,AG-LIM-02,entrega,Entregado al destinatario
+EV-001494,RS-100405,2027-01-04 10:21,AG-TRU-01,admision,Envío admitido en agencia
+EV-001495,RS-100405,2027-01-04 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-001496,RS-100405,2027-01-07 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-001497,RS-100405,2027-01-08 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-001498,RS-100405,2027-01-08 15:59,AG-LIM-02,entrega,Entregado al destinatario
+EV-001499,RS-100406,2027-01-11 10:59,AG-TRU-01,admision,Envío admitido en agencia
+EV-001500,RS-100406,2027-01-11 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-001501,RS-100406,2027-01-14 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-001502,RS-100406,2027-01-21 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-001503,RS-100406,2027-01-21 16:34,AG-LIM-01,entrega,Entregado al destinatario
+EV-001504,RS-100407,2027-01-12 10:02,AG-LIM-01,admision,Envío admitido en agencia
+EV-001505,RS-100407,2027-01-12 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-001506,RS-100407,2027-01-19 07:00,AG-IQT-01,llegada,Llega a la agencia de destino
+EV-001507,RS-100407,2027-01-20 09:00,AG-IQT-01,en_reparto,Sale a reparto
+EV-001508,RS-100407,2027-01-20 16:02,AG-IQT-01,entrega,Entregado al destinatario
+EV-001509,RS-100408,2027-01-11 10:30,AG-LIM-01,admision,Envío admitido en agencia
+EV-001510,RS-100408,2027-01-11 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-001511,RS-100408,2027-01-12 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-001512,RS-100408,2027-01-12 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-001513,RS-100408,2027-01-12 15:05,AG-LIM-01,entrega,Entregado al destinatario
+EV-001514,RS-100409,2027-01-11 10:12,AG-TRU-01,admision,Envío admitido en agencia
+EV-001515,RS-100409,2027-01-11 20:00,AG-TRU-01,salida,Sale hacia la agencia de destino
+EV-001516,RS-100409,2027-01-18 07:00,AG-IQT-01,llegada,Llega a la agencia de destino
+EV-001517,RS-100409,2027-01-19 09:00,AG-IQT-01,en_reparto,Sale a reparto
+EV-001518,RS-100409,2027-01-19 11:10,AG-IQT-01,entrega,Entregado al destinatario
+EV-001519,RS-100410,2027-01-08 10:51,AG-CIX-01,admision,Envío admitido en agencia
+EV-001520,RS-100410,2027-01-08 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-001521,RS-100410,2027-01-11 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-001522,RS-100410,2027-01-12 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-001523,RS-100410,2027-01-12 17:45,AG-LIM-02,entrega,Entregado al destinatario
+EV-001524,RS-100411,2027-01-07 10:23,AG-CIX-01,admision,Envío admitido en agencia
+EV-001525,RS-100411,2027-01-07 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-001526,RS-100411,2027-01-12 07:00,AG-LIM-02,llegada,Llega a la agencia de destino
+EV-001527,RS-100411,2027-01-13 09:00,AG-LIM-02,en_reparto,Sale a reparto
+EV-001528,RS-100411,2027-01-13 16:27,AG-LIM-02,entrega,Entregado al destinatario
+EV-001529,RS-100412,2027-01-11 10:10,AG-CIX-01,admision,Envío admitido en agencia
+EV-001530,RS-100412,2027-01-11 20:00,AG-CIX-01,salida,Sale hacia la agencia de destino
+EV-001531,RS-100412,2027-01-12 07:00,AG-PIU-01,llegada,Llega a la agencia de destino
+EV-001532,RS-100412,2027-01-13 09:00,AG-PIU-01,en_reparto,Sale a reparto
+EV-001533,RS-100412,2027-01-13 13:47,AG-PIU-01,entrega,Entregado al destinatario
+EV-001534,RS-100413,2027-01-19 10:58,AG-LIM-02,admision,Envío admitido en agencia
+EV-001535,RS-100413,2027-01-19 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-001536,RS-100414,2027-01-19 10:13,AG-LIM-02,admision,Envío admitido en agencia
+EV-001537,RS-100414,2027-01-19 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-001538,RS-100414,2027-01-20 07:00,AG-HYO-01,llegada,Llega a la agencia de destino
+EV-001539,RS-100414,2027-01-20 09:00,AG-HYO-01,en_reparto,Sale a reparto
+EV-001540,RS-100414,2027-01-20 13:46,AG-HYO-01,entrega,Entregado al destinatario
+EV-001541,RS-100415,2027-01-18 10:32,AG-PIU-01,admision,Envío admitido en agencia
+EV-001542,RS-100415,2027-01-18 20:00,AG-PIU-01,salida,Sale hacia la agencia de destino
+EV-001543,RS-100415,2027-01-19 07:00,AG-AQP-01,llegada,Llega a la agencia de destino
+EV-001544,RS-100415,2027-01-20 09:00,AG-AQP-01,en_reparto,Sale a reparto
+EV-001545,RS-100415,2027-01-20 16:50,AG-AQP-01,entrega,Entregado al destinatario
+EV-001546,RS-100416,2027-01-18 10:41,AG-LIM-02,admision,Envío admitido en agencia
+EV-001547,RS-100416,2027-01-18 20:00,AG-LIM-02,salida,Sale hacia la agencia de destino
+EV-001548,RS-100416,2027-01-21 07:00,AG-TRU-01,llegada,Llega a la agencia de destino
+EV-001549,RS-100417,2027-01-11 10:11,AG-AQP-01,admision,Envío admitido en agencia
+EV-001550,RS-100417,2027-01-11 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-001551,RS-100417,2027-01-14 07:00,AG-LIM-01,llegada,Llega a la agencia de destino
+EV-001552,RS-100417,2027-01-15 09:00,AG-LIM-01,en_reparto,Sale a reparto
+EV-001553,RS-100417,2027-01-15 11:11,AG-LIM-01,entrega,Entregado al destinatario
+EV-001554,RS-100418,2027-01-13 10:32,AG-AQP-01,admision,Envío admitido en agencia
+EV-001555,RS-100418,2027-01-13 20:00,AG-AQP-01,salida,Sale hacia la agencia de destino
+EV-001556,RS-100418,2027-01-18 07:00,AG-TRU-01,llegada,Llega a la agencia de destino
+EV-001557,RS-100418,2027-01-19 09:00,AG-TRU-01,en_reparto,Sale a reparto
+EV-001558,RS-100418,2027-01-19 14:03,AG-TRU-01,entrega,Entregado al destinatario
+EV-001559,RS-100466,2027-01-19 10:45,AG-CUS-01,admision,Envío admitido en agencia
+EV-001560,RS-100466,2027-01-19 20:00,AG-CUS-01,salida,Sale hacia la agencia de destino
+EV-001561,RS-100511,2027-01-06 10:48,AG-LIM-01,admision,Envío admitido en agencia
+EV-001562,RS-100511,2027-01-06 20:00,AG-LIM-01,salida,Sale hacia la agencia de destino
+EV-001563,RS-100511,2027-01-07 07:00,AG-HYO-01,llegada,Llega a la agencia de destino
+EV-001564,RS-100511,2027-01-07 09:00,AG-HYO-01,incidencia,No se ubica el paquete en el despacho: búsqueda en curso

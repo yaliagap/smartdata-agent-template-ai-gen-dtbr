@@ -2,7 +2,9 @@
 
 Plantilla del proyecto final del curso **IA Generativa en Databricks** de SmartData.
 
-Con esta plantilla construyes, para el reto que te asignaron, un agente que responde preguntas sobre los documentos de una empresa y consulta sus datos. El agente se despliega en Databricks Free Edition como un proyecto de código.
+Con esta plantilla construyes **el copiloto de Rutas del Sur**, una empresa de envíos: un agente que responde preguntas sobre sus documentos y consulta sus datos. El agente se despliega en Databricks Free Edition como un proyecto de código.
+
+📋 **El reto, lo que debes construir y la rúbrica:** [`docs/PROYECTO_FINAL.md`](docs/PROYECTO_FINAL.md)
 
 > **Antes de empezar:** borra las secciones marcadas con 🧭 cuando ya no las necesites y completa las marcadas con ✍️.
 
@@ -26,9 +28,10 @@ Con esta plantilla construyes, para el reto que te asignaron, un agente que resp
 | `src/evaluacion/` | Tus scorers: reglas de código, Guidelines y jueces LLM | Tú |
 | `app/` | La interfaz de chat (Databricks App) | Tú, con la UI que prefieras |
 | `notebooks/` | Notebooks delgados que llaman al código de `src/` | Tú |
-| `datos/proyecto/` | Tablas y documentos de tu reto | Te los entrega tu profesor |
-| `datos/evaluacion/` | Tus preguntas de prueba (`.jsonl`) | Tú |
-| `docs/` | Arquitectura y decisiones del proyecto | Tú |
+| `datos/proyecto/` | Tablas y documentos de Rutas del Sur, tu caso | Vienen listos |
+| `datos/ejemplo_comercial_andes/` | Documentos del ejemplo de clase, para seguir al profesor | Vienen listos |
+| `datos/evaluacion/` | Tus preguntas de prueba (`.jsonl`), con una semilla de 15 casos | Tú, a partir de la semilla |
+| `docs/` | La guía del proyecto, tu arquitectura y tus decisiones | Tú (la guía viene lista) |
 | `evidencias/` | Capturas que prueban cada entrega | Tú |
 
 **Notebooks esperados**, en este orden:
@@ -50,7 +53,7 @@ El job `ingesta_documentos` hace lo que viste en las sesiones 8 a 10, en cinco t
 
 | Tarea | Qué hace | Tabla que deja |
 |---|---|---|
-| `preparar` | Crea el esquema y el volumen, y copia `datos/proyecto/documentos/` | — |
+| `preparar` | Crea el esquema y el volumen, y copia los PDF de `<carpeta_datos>/documentos/` | — |
 | `bronze` | Lee cada PDF con pypdf y, si está disponible, con `ai_parse_document` | `documentos_bronze` |
 | `silver` | Convierte cada documento en Markdown limpio, con sus secciones | `documentos_silver` |
 | `gold` | Corta por sección y antepone `[documento › sección]` a cada chunk | `documentos_chunks_gold` |
@@ -58,7 +61,7 @@ El job `ingesta_documentos` hace lo que viste en las sesiones 8 a 10, en cinco t
 
 Para usarla:
 
-1. Pon tus PDF en `datos/proyecto/documentos/`.
+1. Los PDF de Rutas del Sur ya están en `datos/proyecto/documentos/`. Para cargar los del ejemplo de clase, despliega con `--var carpeta_datos=datos/ejemplo_comercial_andes`.
 2. Completa los `TODO` de `databricks.yml`: catálogo y endpoint de AI Search.
 3. Despliega el bundle y corre el job `ingesta_documentos`.
 
