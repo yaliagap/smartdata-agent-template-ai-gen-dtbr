@@ -217,7 +217,7 @@ baja de un umbral. Necesita credenciales de Databricks como secretos de GitHub, 
   tu profesor.
 - **El README** completo: tu caso, cómo se corre desde cero, tus decisiones, la bitácora de versiones y lo que aprendiste.
 - **Las evidencias** en `evidencias/`, con los nombres de su README.
-- Tienes **5 días después de la última sesión** para entregar. La fecha exacta la confirma tu profesor.
+- Tienes hasta **3 días después de la última sesión** para entregar. La fecha exacta la confirma tu profesor.
 
 Al terminar, borra el endpoint del agente, la App y el índice de AI Search con el notebook `99_limpieza`: son los
 recursos que más consumen de Free Edition.
