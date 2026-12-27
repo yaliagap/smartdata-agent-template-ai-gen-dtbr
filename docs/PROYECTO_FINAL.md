@@ -21,6 +21,19 @@ Es el mismo patrón que el profesor construye en clase con Comercial Andes, en o
 
 Los datos y documentos están en `datos/proyecto/`. Lee su README antes de diseñar nada.
 
+## Antes de empezar: los límites de Free Edition
+
+Free Edition permite **un solo endpoint de AI Search** y **un solo proyecto de Lakebase** por cuenta. El copiloto
+de la clase ya usa los dos, así que tu proyecto no cabe en el mismo workspace. Elige una opción:
+
+| Opción | Cómo | A tener en cuenta |
+|---|---|---|
+| **Dos cuentas de Free Edition** (recomendada) | Una para seguir la clase y otra, con otro correo, para tu proyecto | Avanzas el proyecto en paralelo, sesión por sesión |
+| **Trial de Databricks** | Un workspace de prueba con más capacidad | Sus créditos duran poco: revisa las condiciones vigentes al crearlo |
+| **Una sola cuenta** | Al final del curso borras el copiloto de la clase (`99_limpieza`) y construyes tu proyecto | No puedes avanzar en paralelo y te quedan solo los días de entrega |
+
+Lo que se evalúa son tu repositorio y tus evidencias, no el workspace: usa el que te deje avanzar a tiempo.
+
 ## Qué debes construir
 
 Ocho piezas obligatorias. Cada una corresponde a una sesión del curso.
@@ -204,7 +217,7 @@ baja de un umbral. Necesita credenciales de Databricks como secretos de GitHub, 
   tu profesor.
 - **El README** completo: tu caso, cómo se corre desde cero, tus decisiones, la bitácora de versiones y lo que aprendiste.
 - **Las evidencias** en `evidencias/`, con los nombres de su README.
-- La fecha de entrega la indica tu profesor.
+- Tienes **5 días después de la última sesión** para entregar. La fecha exacta la confirma tu profesor.
 
 Al terminar, borra el endpoint del agente, la App y el índice de AI Search con el notebook `99_limpieza`: son los
 recursos que más consumen de Free Edition.
