@@ -35,15 +35,19 @@ Con esta plantilla construyes **el copiloto de Rutas del Sur**, una empresa de e
 | `docs/` | La guía del proyecto, tu arquitectura y tus decisiones | Tú (la guía viene lista) |
 | `evidencias/` | Capturas que prueban cada entrega | Tú |
 
-**Notebooks esperados**, en este orden:
+**Notebooks esperados**, en este orden. Cada uno es parte de tu entrega: los reviso para ver cómo construiste cada
+pieza, así que coméntalos y deja claro qué hace cada paso.
 
 | Notebook | Para qué |
 |---|---|
 | `00_setup` | **Viene listo:** crea las 7 tablas de Rutas del Sur en Unity Catalog. Córrelo primero |
+| `00_identidad` | Crea la identidad del agente: el proyecto de Lakebase, el service principal, sus permisos y el secret scope |
 | `01_ingesta` | Corre la ingesta de documentos y crea el índice |
-| `02_agente` | Prueba el agente en el notebook |
-| `03_despliegue` | Registra el agente en Unity Catalog y lo despliega en un endpoint |
-| `04_evaluacion` | Crea el dataset de evaluación y corre los scorers |
+| `02_herramientas` | Crea y prueba tus funciones de Unity Catalog: las herramientas del agente |
+| `03_despliegue` | Crea el model service del LLM, registra el prompt, prueba el agente, lo registra en Unity Catalog y lo despliega |
+| `04_evaluacion` | Mide la recuperación del índice y evalúa las respuestas del agente |
+| `05_monitoreo` | Activa las trazas y los jueces en producción, y muestra el uso del modelo |
+| `06_guardrails` | Crea los guardrails del LLM y la tabla de reclamos que usa la confirmación humana |
 | `99_limpieza` | Borra lo que creaste para liberar las cuotas de Free Edition |
 
 **Formatos:** los notebooks van en `.ipynb`, porque guardan el entorno de serverless (versión 5) y se abren listos para correr. El código reutilizable va en módulos `.py` dentro de `src/`. Las salidas de los notebooks no se suben al repositorio.
