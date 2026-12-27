@@ -28,7 +28,7 @@ Con esta plantilla construyes **el copiloto de Rutas del Sur**, una empresa de e
 | `src/agente/` | El agente, su configuración y sus herramientas | Tú |
 | `src/evaluacion/` | Tus scorers: reglas de código, Guidelines y jueces LLM | Tú |
 | `app/` | La interfaz de chat (Databricks App) | Tú, con la UI que prefieras |
-| `notebooks/` | Notebooks delgados que llaman al código de `src/` | Tú (el `00_setup` viene listo) |
+| `notebooks/` | Notebooks delgados que llaman al código de `src/` | Tú (`00_setup` y `00_identidad` vienen listos) |
 | `datos/proyecto/` | Tablas y documentos de Rutas del Sur, tu caso (los carga `notebooks/00_setup`) | Vienen listos |
 | `datos/ejemplo_comercial_andes/` | Documentos y notebook de tablas del ejemplo de clase, para seguir al profesor | Vienen listos: solo córrelo |
 | `datos/evaluacion/` | Tus preguntas de prueba (`.jsonl`), con una semilla de 15 casos | Tú, a partir de la semilla |
@@ -41,7 +41,7 @@ pieza, así que coméntalos y deja claro qué hace cada paso.
 | Notebook | Para qué |
 |---|---|
 | `00_setup` | **Viene listo:** crea las 7 tablas de Rutas del Sur en Unity Catalog. Córrelo primero |
-| `00_identidad` | Crea la identidad del agente: el proyecto de Lakebase, el service principal, sus permisos y el secret scope |
+| `00_identidad` | **Viene listo:** crea la identidad del agente (proyecto de Lakebase, service principal, permisos y secret scope). Cambia los nombres marcados con `TODO` y córrelo una vez por workspace |
 | `01_ingesta` | Corre la ingesta de documentos y crea el índice |
 | `02_herramientas` | Crea y prueba tus funciones de Unity Catalog: las herramientas del agente |
 | `03_despliegue` | Crea el model service del LLM, registra el prompt, prueba el agente, lo registra en Unity Catalog y lo despliega |

@@ -7,6 +7,7 @@ Capturas que prueban cada entrega. Nómbralas con la sesión y lo que muestran. 
 | `s10_tablas_e_indice.png` | Las tablas gold en Unity Catalog y el índice de AI Search sincronizado |
 | `s11_herramientas.png` | Tus funciones de Unity Catalog, con su descripción |
 | `s12_traza_agente.png` | Una traza del agente donde se ve qué herramientas usó |
+| `s12_identidad.png` | El service principal y el secret scope de tu agente, creados por `00_identidad` |
 | `s12_endpoint_listo.png` | El endpoint del agente en estado *Ready* |
 | `s13_resultados_evaluacion.png` | Los resultados de tus scorers en MLflow |
 | `s13_comparacion_versiones.png` | Tus dos versiones comparadas con el mismo dataset |

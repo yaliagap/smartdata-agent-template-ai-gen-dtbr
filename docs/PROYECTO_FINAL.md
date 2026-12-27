@@ -56,7 +56,7 @@ cuando la termines: es lo mismo que voy a revisar.
 | 1 · Ingesta e índice | 10 | El job `ingesta_documentos` (`src/ingesta/`, con pruebas) y los 3 PDF | Configurarlo, desplegarlo y correrlo; revisar que los chunks tengan sentido | `01_ingesta`, `s10_tablas_e_indice.png` |
 | 2 · Tablas y herramientas | 15 | Los 7 CSV y `notebooks/00_setup`, que crea las tablas | Correr `00_setup`; diseñar, crear y probar tus funciones de Unity Catalog | `02_herramientas`, `s11_herramientas.png` |
 | 3 · Agente | 15 | Nada: el ejemplo de clase es tu referencia | Todo el agente | `src/agente/`, `s12_traza_agente.png` |
-| 4 · Despliegue | 5 | El secret scope declarado en `resources/secretos.yml` | Crear su identidad, registrarlo en Unity Catalog y desplegarlo | `00_identidad`, `03_despliegue`, `s12_endpoint_listo.png` |
+| 4 · Despliegue | 5 | `notebooks/00_identidad`, que crea la identidad del agente, y el secret scope declarado en `resources/secretos.yml` | Poner tus nombres en `00_identidad` y correrlo; registrar el agente en Unity Catalog y desplegarlo | `03_despliegue`, `s12_identidad.png`, `s12_endpoint_listo.png` |
 | 5 · Evaluación | 20 | Las métricas de recuperación (`src/evaluacion/`, con pruebas) y las dos semillas | Ampliar las semillas, comparar configuraciones y versiones, explicar la mejora; llevar la bitácora de versiones | `04_evaluacion`, `s13_versiones.png`, `s13_metricas_recuperacion.png`, `s13_resultados_evaluacion.png`, `s13_comparacion_versiones.png` |
 | 6 · App | 10 | Los requisitos mínimos en `app/README.md` | Toda la App, con la UI que prefieras; activar el monitoreo | `app/`, `05_monitoreo`, `s14_app_respondiendo.png`, `s14_uso_del_modelo.png` |
 | 7 · Seguridad | 15 | Nada: la sesión 15 es tu referencia | Guardrail, confirmación humana y tabla del DASF | `06_guardrails`, `07_confirmacion`, `s15_guardrail.png`, `s15_confirmacion.png` |
@@ -82,7 +82,8 @@ cuando la termines: es lo mismo que voy a revisar.
 - [ ] Recuerda la conversación con la memoria en Lakebase
 
 **4 · Despliegue**
-- [ ] En `00_identidad` creé el proyecto de Lakebase, el service principal y el secret scope
+- [ ] Puse mis nombres en `00_identidad` y lo corrí: mi proyecto de Lakebase, mi service principal y mi secret scope existen (`s12_identidad.png`)
+- [ ] En `docs/` expliqué qué permisos tiene el service principal de mi agente y por qué los necesita
 - [ ] Está registrado en Unity Catalog y desplegado con `agents.deploy` desde `03_despliegue`
 - [ ] Las credenciales de su service principal están en el secret scope, no en el código
 
