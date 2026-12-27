@@ -27,9 +27,9 @@ Con esta plantilla construyes **el copiloto de Rutas del Sur**, una empresa de e
 | `src/agente/` | El agente, su configuración y sus herramientas | Tú |
 | `src/evaluacion/` | Tus scorers: reglas de código, Guidelines y jueces LLM | Tú |
 | `app/` | La interfaz de chat (Databricks App) | Tú, con la UI que prefieras |
-| `notebooks/` | Notebooks delgados que llaman al código de `src/` | Tú |
-| `datos/proyecto/` | Tablas y documentos de Rutas del Sur, tu caso | Vienen listos |
-| `datos/ejemplo_comercial_andes/` | Documentos del ejemplo de clase, para seguir al profesor | Vienen listos |
+| `notebooks/` | Notebooks delgados que llaman al código de `src/` | Tú (el `00_setup` viene listo) |
+| `datos/proyecto/` | Tablas y documentos de Rutas del Sur, tu caso (los carga `notebooks/00_setup`) | Vienen listos |
+| `datos/ejemplo_comercial_andes/` | Documentos y notebook de tablas del ejemplo de clase, para seguir al profesor | Vienen listos: solo córrelo |
 | `datos/evaluacion/` | Tus preguntas de prueba (`.jsonl`), con una semilla de 15 casos | Tú, a partir de la semilla |
 | `docs/` | La guía del proyecto, tu arquitectura y tus decisiones | Tú (la guía viene lista) |
 | `evidencias/` | Capturas que prueban cada entrega | Tú |
@@ -38,7 +38,7 @@ Con esta plantilla construyes **el copiloto de Rutas del Sur**, una empresa de e
 
 | Notebook | Para qué |
 |---|---|
-| `00_setup` | Crea el catálogo, los esquemas y el volumen, y carga `datos/proyecto/` |
+| `00_setup` | **Viene listo:** crea las 7 tablas de Rutas del Sur en Unity Catalog. Córrelo primero |
 | `01_ingesta` | Corre la ingesta de documentos y crea el índice |
 | `02_agente` | Prueba el agente en el notebook |
 | `03_despliegue` | Registra el agente en Unity Catalog y lo despliega en un endpoint |

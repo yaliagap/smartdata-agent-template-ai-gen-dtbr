@@ -18,6 +18,11 @@ datos/proyecto/
 └── tablas/       7 tablas en CSV
 ```
 
+## Cómo cargarlo
+
+1. **Las tablas:** abre `notebooks/00_setup.ipynb` desde tu Git folder, conéctalo a Serverless y ejecuta todo. Crea `rutas_del_sur.operaciones` (puedes cambiar el catálogo y el esquema en los widgets) con comentarios, llaves primarias y foráneas.
+2. **Los documentos:** despliega el bundle y corre el job `ingesta_documentos`. Carga los PDF de `documentos/` y crea el índice.
+
 ### Documentos
 
 | Archivo | Qué contiene |
