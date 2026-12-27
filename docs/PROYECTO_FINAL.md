@@ -32,8 +32,12 @@ Ocho piezas obligatorias. Cada una corresponde a una sesión del curso.
 3. **El agente** (sesión 12). Un `ResponsesAgent` con `predict_stream`, que usa tus herramientas y el índice
    (RAG con citas). Las instrucciones en el **Prompt Registry** y la memoria de la conversación en **Lakebase**.
 4. **Despliegue** (sesión 12). El agente registrado en Unity Catalog y desplegado con `agents.deploy`.
-5. **Evaluación** (sesión 13). Un dataset de **al menos 25 casos** (la semilla de 15 más 10 tuyos), scorers de
-   código, `Guidelines` y un juez LLM, y **dos versiones del agente** comparadas con el mismo dataset.
+5. **Evaluación** (sesiones 10 y 13). Dos partes:
+   - **La recuperación:** las métricas de `src/evaluacion/recuperacion.py` (hit@k, MRR, recall, precision y NDCG)
+     sobre **al menos 15 preguntas** (la semilla de 10 más 5 tuyas), comparando **dos configuraciones** del índice:
+     ANN contra HYBRID, k = 3 contra k = 5 o chunks de distinto tamaño. Las métricas, registradas en un run de MLflow.
+   - **Las respuestas:** un dataset de **al menos 25 casos** (la semilla de 15 más 10 tuyos), scorers de código,
+     `Guidelines` y un juez LLM, y **dos versiones del agente** comparadas con el mismo dataset.
 6. **La App** (sesión 14). Una Databricks App que conversa con el endpoint en streaming y sabe qué asesor está
    usando el copiloto. El uso del modelo visible en la inference table o la usage table.
 7. **Seguridad** (sesión 15). Al menos **un guardrail** sobre el model service del LLM (por ejemplo, datos
@@ -59,6 +63,30 @@ una consulta real del asesor.
 Las reglas para calcular tarifas y compensaciones están en los PDF; los montos de la semilla de evaluación te
 sirven para comprobar que tus funciones dan lo mismo.
 
+## Cómo medir la recuperación
+
+Tu función de búsqueda devuelve las etiquetas `documento › sección` de los resultados, en orden. `evaluar` hace
+el resto:
+
+```python
+import json
+import sys
+
+sys.path.append("../src/evaluacion")
+from recuperacion import etiqueta, evaluar
+
+preguntas = [json.loads(l) for l in open("../datos/evaluacion/recuperacion_rutas_del_sur.jsonl", encoding="utf-8")]
+
+
+def buscar_hibrida(pregunta, k):
+    filas = indice.similarity_search(query_text=pregunta, columns=["documento", "seccion"],
+                                     num_results=k, query_type="HYBRID")["result"]["data_array"]
+    return [etiqueta(fila[0], fila[1]) for fila in filas]
+
+
+print(evaluar(preguntas, buscar_hibrida, k=5))
+```
+
 ## Bonus
 
 Suman hasta 15 puntos y no restan si no llegas.
@@ -69,6 +97,9 @@ Suman hasta 15 puntos y no restan si no llegas.
 | Monitoreo en producción: scorers que evalúan las trazas del endpoint | 5 |
 | Las pruebas de `tests/` corriendo en GitHub Actions en cada pull request | 5 |
 
+Para ir más allá con el CI: un job que corra la evaluación de recuperación contra tu índice y falle si el recall
+baja de un umbral. Necesita credenciales de Databricks como secretos de GitHub, por eso no es obligatorio.
+
 ## Rúbrica
 
 | Criterio | Puntos | Qué se mira |
@@ -77,7 +108,7 @@ Suman hasta 15 puntos y no restan si no llegas.
 | Tablas y herramientas | 15 | Herramientas útiles y bien descritas; una en Python; resultados correctos |
 | Agente | 15 | Elige bien sus herramientas, cita sus fuentes, usa Prompt Registry y memoria |
 | Despliegue | 5 | El endpoint responde con el agente registrado en Unity Catalog |
-| Evaluación | 20 | Hechos verificables, scorers adecuados, dos versiones comparadas y una mejora explicada |
+| Evaluación | 20 | Recuperación (8): dos configuraciones del índice comparadas con las métricas. Respuestas (12): hechos verificables, scorers adecuados, dos versiones comparadas y una mejora explicada |
 | App | 10 | Streaming, identidad del asesor, uso del modelo visible |
 | Seguridad | 15 | Guardrail funcionando, confirmación antes de escribir, tabla del DASF |
 | Bundle, README y evidencias | 10 | Se despliega con el bundle; el README se entiende; las evidencias prueban cada pieza |
