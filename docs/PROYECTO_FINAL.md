@@ -37,7 +37,8 @@ Ocho piezas obligatorias. Cada una corresponde a una sesión del curso.
      sobre **al menos 15 preguntas** (la semilla de 10 más 5 tuyas), comparando **dos configuraciones** del índice:
      ANN contra HYBRID, k = 3 contra k = 5 o chunks de distinto tamaño. Las métricas, registradas en un run de MLflow.
    - **Las respuestas:** un dataset de **al menos 25 casos** (la semilla de 15 más 10 tuyos), scorers de código,
-     `Guidelines` y un juez LLM, y **dos versiones del agente** comparadas con el mismo dataset.
+     `Guidelines` y un juez LLM, y **dos versiones del agente** comparadas con el mismo dataset. Cada versión queda
+     registrada en el Prompt Registry y en Unity Catalog, y anotada en tu bitácora de versiones.
 6. **La App** (sesión 14). Una Databricks App que conversa con el endpoint en streaming y sabe qué asesor está
    usando el copiloto. El uso del modelo visible en la inference table o la usage table.
 7. **Seguridad** (sesión 15). Al menos **un guardrail** sobre el model service del LLM (por ejemplo, datos
@@ -56,9 +57,9 @@ cuando la termines: es lo mismo que voy a revisar.
 | 2 · Tablas y herramientas | 15 | Los 7 CSV y `notebooks/00_setup`, que crea las tablas | Correr `00_setup`; diseñar, crear y probar tus funciones de Unity Catalog | `02_herramientas`, `s11_herramientas.png` |
 | 3 · Agente | 15 | Nada: el ejemplo de clase es tu referencia | Todo el agente | `src/agente/`, `s12_traza_agente.png` |
 | 4 · Despliegue | 5 | El secret scope declarado en `resources/secretos.yml` | Crear su identidad, registrarlo en Unity Catalog y desplegarlo | `00_identidad`, `03_despliegue`, `s12_endpoint_listo.png` |
-| 5 · Evaluación | 20 | Las métricas de recuperación (`src/evaluacion/`, con pruebas) y las dos semillas | Ampliar las semillas, comparar configuraciones y versiones, explicar la mejora | `04_evaluacion`, `s13_metricas_recuperacion.png`, `s13_resultados_evaluacion.png`, `s13_comparacion_versiones.png` |
+| 5 · Evaluación | 20 | Las métricas de recuperación (`src/evaluacion/`, con pruebas) y las dos semillas | Ampliar las semillas, comparar configuraciones y versiones, explicar la mejora; llevar la bitácora de versiones | `04_evaluacion`, `s13_versiones.png`, `s13_metricas_recuperacion.png`, `s13_resultados_evaluacion.png`, `s13_comparacion_versiones.png` |
 | 6 · App | 10 | Los requisitos mínimos en `app/README.md` | Toda la App, con la UI que prefieras; activar el monitoreo | `app/`, `05_monitoreo`, `s14_app_respondiendo.png`, `s14_uso_del_modelo.png` |
-| 7 · Seguridad | 15 | Nada: la sesión 15 es tu referencia | Guardrail, confirmación humana y tabla del DASF | `06_guardrails`, `s15_guardrail.png`, `s15_confirmacion.png` |
+| 7 · Seguridad | 15 | Nada: la sesión 15 es tu referencia | Guardrail, confirmación humana y tabla del DASF | `06_guardrails`, `07_confirmacion`, `s15_guardrail.png`, `s15_confirmacion.png` |
 | 8 · Bundle, README y evidencias | 10 | `databricks.yml` con los targets `dev` y `prod` | Sumar tus recursos, desplegar en `prod` y completar el README | `bundle_deploy.png` |
 
 ### Checklist
@@ -91,6 +92,8 @@ cuando la termines: es lo mismo que voy a revisar.
 - [ ] Mi dataset de respuestas tiene al menos 25 casos
 - [ ] Tengo scorers de código, `Guidelines` y un juez LLM
 - [ ] Comparé dos versiones del agente y expliqué qué cambió y por qué
+- [ ] Tengo al menos dos versiones del prompt y dos del modelo, con `@champion` en la desplegada
+- [ ] Mi README tiene la bitácora de versiones, una fila por versión
 
 **6 · App**
 - [ ] La App responde en streaming a través del endpoint del agente
@@ -99,7 +102,9 @@ cuando la termines: es lo mismo que voy a revisar.
 
 **7 · Seguridad**
 - [ ] En `06_guardrails` creé al menos un guardrail sobre el model service del LLM
-- [ ] El agente pide confirmación antes de registrar un reclamo
+- [ ] En `07_confirmacion` creé la tabla de reclamos y probé los dos caminos: el asesor aprueba y el reclamo queda
+  registrado; el asesor rechaza y no se registra nada
+- [ ] La App pide esa misma confirmación antes de registrar un reclamo
 - [ ] Mapeé mis riesgos a los componentes del DASF en una tabla dentro de `docs/`
 
 **8 · Bundle, README y evidencias**
@@ -125,6 +130,21 @@ una consulta real del asesor.
 
 Las reglas para calcular tarifas y compensaciones están en los PDF; los montos de la semilla de evaluación te
 sirven para comprobar que tus funciones dan lo mismo.
+
+## Bitácora de versiones
+
+Vas a iterar: cambiar el prompt, una herramienta o la configuración del índice, y volver a evaluar. Databricks
+guarda ese historial por ti, en el **Prompt Registry** y en las versiones del modelo en **Unity Catalog**. Lo que
+falta es contarlo. Copia esta tabla en tu README y agrega una fila por cada versión que registres:
+
+| Prompt | Modelo | Qué cambió | Por qué | Qué métrica movió |
+|---|---|---|---|---|
+| v1 | v1 | Primera versión | — | Línea base de `04_evaluacion` |
+| v2 | v2 | Ejemplo: el agente pide el código de envío antes de buscar | Inventaba datos cuando faltaba el código | `Guidelines`: 0,70 → 0,95 |
+
+Mínimo **dos versiones del prompt** y **dos versiones del modelo**, con el alias `@champion` en la que está
+desplegada. Cada versión del prompt lleva un mensaje de commit que diga qué cambió. El endpoint no necesita
+historial: `agents.deploy` deja solo la última versión para no gastar la cuota de Free Edition.
 
 ## Cómo medir la recuperación
 
@@ -171,9 +191,9 @@ baja de un umbral. Necesita credenciales de Databricks como secretos de GitHub, 
 | Tablas y herramientas | 15 | Herramientas útiles y bien descritas; una en Python; resultados correctos |
 | Agente | 15 | Elige bien sus herramientas, cita sus fuentes, usa Prompt Registry y memoria |
 | Despliegue | 5 | El endpoint responde con el agente registrado en Unity Catalog |
-| Evaluación | 20 | Recuperación (8): dos configuraciones del índice comparadas con las métricas. Respuestas (12): hechos verificables, scorers adecuados, dos versiones comparadas y una mejora explicada |
+| Evaluación | 20 | Recuperación (8): dos configuraciones del índice comparadas con las métricas. Respuestas (12): hechos verificables, scorers adecuados, dos versiones registradas y comparadas, la bitácora y una mejora explicada |
 | App | 10 | Streaming, identidad del asesor, uso del modelo visible |
-| Seguridad | 15 | Guardrail funcionando, confirmación antes de escribir, tabla del DASF |
+| Seguridad | 15 | Guardrail funcionando, confirmación probada al aprobar y al rechazar, tabla del DASF |
 | Bundle, README y evidencias | 10 | Se despliega con el bundle; el README se entiende; las evidencias prueban cada pieza |
 | **Total** | **100** | **+ 15 de bonus** |
 
@@ -181,7 +201,7 @@ baja de un umbral. Necesita credenciales de Databricks como secretos de GitHub, 
 
 - **Tu repositorio**, creado desde esta plantilla con **Use this template**. Si es privado, dale acceso de lectura a
   tu profesor.
-- **El README** completo: tu caso, cómo se corre desde cero, tus decisiones y lo que aprendiste.
+- **El README** completo: tu caso, cómo se corre desde cero, tus decisiones, la bitácora de versiones y lo que aprendiste.
 - **Las evidencias** en `evidencias/`, con los nombres de su README.
 - La fecha de entrega la indica tu profesor.
 

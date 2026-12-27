@@ -47,7 +47,8 @@ pieza, así que coméntalos y deja claro qué hace cada paso.
 | `03_despliegue` | Crea el model service del LLM, registra el prompt, prueba el agente, lo registra en Unity Catalog y lo despliega |
 | `04_evaluacion` | Mide la recuperación del índice y evalúa las respuestas del agente |
 | `05_monitoreo` | Activa las trazas y los jueces en producción, y muestra el uso del modelo |
-| `06_guardrails` | Crea los guardrails del LLM y la tabla de reclamos que usa la confirmación humana |
+| `06_guardrails` | Crea los guardrails sobre el model service del LLM |
+| `07_confirmacion` | Crea la tabla de reclamos en Lakebase y prueba la confirmación humana: aprobar y rechazar |
 | `99_limpieza` | Borra lo que creaste para liberar las cuotas de Free Edition |
 
 **Formatos:** los notebooks van en `.ipynb`, porque guardan el entorno de serverless (versión 5) y se abren listos para correr. El código reutilizable va en módulos `.py` dentro de `src/`. Las salidas de los notebooks no se suben al repositorio.

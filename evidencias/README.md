@@ -10,6 +10,7 @@ Capturas que prueban cada entrega. Nómbralas con la sesión y lo que muestran. 
 | `s12_endpoint_listo.png` | El endpoint del agente en estado *Ready* |
 | `s13_resultados_evaluacion.png` | Los resultados de tus scorers en MLflow |
 | `s13_comparacion_versiones.png` | Tus dos versiones comparadas con el mismo dataset |
+| `s13_versiones.png` | Las versiones del prompt en el Prompt Registry y las del modelo en Unity Catalog, con `@champion` |
 | `s13_metricas_recuperacion.png` | La tabla de hit@k, MRR, recall, precision y NDCG de al menos dos configuraciones del índice |
 | `s14_app_respondiendo.png` | La App con al menos dos intercambios reales |
 | `s14_uso_del_modelo.png` | La inference table o la usage table con tus consultas |
