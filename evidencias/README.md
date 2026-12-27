@@ -17,7 +17,7 @@ Capturas que prueban cada entrega. Nómbralas con la sesión y lo que muestran. 
 | `s14_uso_del_modelo.png` | La inference table o la usage table con tus consultas |
 | `s15_guardrail.png` | Un guardrail bloqueando o registrando una solicitud |
 | `s15_confirmacion.png` | La App pidiendo confirmación antes de registrar un reclamo |
-| `bundle_deploy.png` | La salida de `databricks bundle deploy` en el target `prod` |
+| `bundle_deploy.png` | El deploy en el target `prod` (botón **Deployments** o `databricks bundle deploy`) |
 
 Puedes sumar las que quieras. Si algo no funcionó, sube la captura del error y cuéntalo en el README:
 también es evidencia.
