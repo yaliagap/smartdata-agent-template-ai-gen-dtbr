@@ -5,6 +5,7 @@ Plantilla del proyecto final del curso **IA Generativa en Databricks** de SmartD
 Con esta plantilla construyes **el copiloto de Rutas del Sur**, una empresa de envíos: un agente que responde preguntas sobre sus documentos y consulta sus datos. El agente se despliega en Databricks Free Edition como un proyecto de código.
 
 📋 **El reto, lo que debes construir y la rúbrica:** [`docs/PROYECTO_FINAL.md`](docs/PROYECTO_FINAL.md)
+✅ **Qué viene hecho y qué haces tú, con el checklist que voy a revisar:** [Tu hoja de ruta](docs/PROYECTO_FINAL.md#tu-hoja-de-ruta)
 
 > **Antes de empezar:** borra las secciones marcadas con 🧭 cuando ya no las necesites y completa las marcadas con ✍️.
 

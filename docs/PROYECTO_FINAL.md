@@ -45,6 +45,66 @@ Ocho piezas obligatorias. Cada una corresponde a una sesión del curso.
    componentes del DASF.
 8. **Bundle** (sesión 14). El proyecto se despliega con `databricks bundle deploy` en los targets `dev` y `prod`.
 
+## Tu hoja de ruta
+
+Qué viene hecho, qué haces tú y cómo se evalúa cada pieza. Copia esta lista en tu README y marca cada casilla
+cuando la termines: es lo mismo que voy a revisar.
+
+| Pieza | Puntos | Viene hecho | Tú haces | Evidencia |
+|---|---|---|---|---|
+| 1 · Ingesta e índice | 10 | El job `ingesta_documentos` (`src/ingesta/`, con pruebas) y los 3 PDF | Configurarlo, desplegarlo y correrlo; revisar que los chunks tengan sentido | `s10_tablas_e_indice.png` |
+| 2 · Tablas y herramientas | 15 | Los 7 CSV y `notebooks/00_setup`, que crea las tablas | Correr `00_setup`; diseñar y crear tus funciones de Unity Catalog | `s11_herramientas.png` |
+| 3 · Agente | 15 | Nada: el ejemplo de clase es tu referencia | Todo el agente | `s12_traza_agente.png` |
+| 4 · Despliegue | 5 | El secret scope declarado en `resources/secretos.yml` | Registrarlo en Unity Catalog y desplegarlo | `s12_endpoint_listo.png` |
+| 5 · Evaluación | 20 | Las métricas de recuperación (`src/evaluacion/`, con pruebas) y las dos semillas | Ampliar las semillas, comparar configuraciones y versiones, explicar la mejora | `s13_metricas_recuperacion.png`, `s13_resultados_evaluacion.png`, `s13_comparacion_versiones.png` |
+| 6 · App | 10 | Los requisitos mínimos en `app/README.md` | Toda la App, con la UI que prefieras | `s14_app_respondiendo.png`, `s14_uso_del_modelo.png` |
+| 7 · Seguridad | 15 | Nada: la sesión 15 es tu referencia | Guardrail, confirmación humana y tabla del DASF | `s15_guardrail.png`, `s15_confirmacion.png` |
+| 8 · Bundle, README y evidencias | 10 | `databricks.yml` con los targets `dev` y `prod` | Sumar tus recursos, desplegar en `prod` y completar el README | `bundle_deploy.png` |
+
+### Checklist
+
+**1 · Ingesta e índice**
+- [ ] Completé los `TODO` de `databricks.yml` (catálogo y endpoint de AI Search)
+- [ ] Desplegué el bundle y el job `ingesta_documentos` terminó bien
+- [ ] El índice está sincronizado y una búsqueda de prueba devuelve la sección correcta
+
+**2 · Tablas y herramientas**
+- [ ] Corrí `notebooks/00_setup` y las 7 tablas están en Unity Catalog
+- [ ] Creé al menos 4 funciones de Unity Catalog, una en Python, con descripciones claras
+- [ ] Probé cada función con los envíos de prueba y da lo mismo que los PDF
+
+**3 · Agente**
+- [ ] Es un `ResponsesAgent` con `predict_stream` que usa mis herramientas
+- [ ] Busca en el índice y cita la sección de donde saca la respuesta
+- [ ] Sus instrucciones están en el Prompt Registry
+- [ ] Recuerda la conversación con la memoria en Lakebase
+
+**4 · Despliegue**
+- [ ] Está registrado en Unity Catalog y desplegado con `agents.deploy`
+- [ ] Las credenciales de su service principal están en el secret scope, no en el código
+
+**5 · Evaluación**
+- [ ] Agregué al menos 5 preguntas de recuperación, etiquetadas por sección
+- [ ] Comparé dos configuraciones del índice con `evaluar` y las registré en MLflow
+- [ ] Mi dataset de respuestas tiene al menos 25 casos
+- [ ] Tengo scorers de código, `Guidelines` y un juez LLM
+- [ ] Comparé dos versiones del agente y expliqué qué cambió y por qué
+
+**6 · App**
+- [ ] La App responde en streaming a través del endpoint del agente
+- [ ] Envía el usuario autenticado en `custom_inputs`
+- [ ] Se ve el uso del modelo en la inference table o la usage table
+
+**7 · Seguridad**
+- [ ] Hay al menos un guardrail sobre el model service del LLM
+- [ ] El agente pide confirmación antes de registrar un reclamo
+- [ ] Mapeé mis riesgos a los componentes del DASF en una tabla dentro de `docs/`
+
+**8 · Bundle, README y evidencias**
+- [ ] El proyecto se despliega con `databricks bundle deploy` en `dev` y en `prod`
+- [ ] El README explica el caso, cómo se corre desde cero, mis decisiones y lo que aprendí
+- [ ] Todas las capturas están en `evidencias/` con los nombres de su README
+
 ## Ideas de herramientas
 
 Son un punto de partida: tú decides cuáles construir, cómo se llaman y qué reciben. El criterio es que resuelvan
