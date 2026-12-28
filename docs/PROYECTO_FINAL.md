@@ -47,8 +47,9 @@ Ocho piezas obligatorias. Cada una corresponde a una sesión del curso.
 4. **Despliegue** (sesión 12). El agente registrado en Unity Catalog y desplegado con `agents.deploy`.
 5. **Evaluación** (sesiones 10 y 13). Dos partes:
    - **La recuperación:** las métricas de `src/evaluacion/recuperacion.py` (hit@k, MRR, recall, precision y NDCG)
-     sobre **al menos 15 preguntas** (la semilla de 10 más 5 tuyas), comparando **dos configuraciones** del índice:
-     ANN contra HYBRID, k = 3 contra k = 5 o chunks de distinto tamaño. Las métricas, registradas en un run de MLflow.
+     sobre **al menos 15 preguntas** (la semilla de 10 más 5 tuyas), comparando **dos configuraciones de búsqueda**
+     sobre tu único índice: el modo (`ANN`, `FULL_TEXT` o `HYBRID`) o el número de resultados (k = 3 contra k = 5).
+     No hace falta otro índice: Free Edition permite uno solo. Las métricas, registradas en un run de MLflow.
    - **Las respuestas:** un dataset de **al menos 25 casos** (la semilla de 15 más 10 tuyos), scorers de código,
      `Guidelines` y un juez LLM, y **dos versiones del agente** comparadas con el mismo dataset. Cada versión queda
      registrada en el Prompt Registry y en Unity Catalog, y anotada en tu bitácora de versiones.
@@ -102,7 +103,7 @@ cuando la termines: es lo mismo que voy a revisar.
 
 **5 · Evaluación**
 - [ ] Agregué al menos 5 preguntas de recuperación, etiquetadas por sección
-- [ ] Comparé dos configuraciones del índice con `evaluar` y las registré en MLflow
+- [ ] Comparé dos configuraciones de búsqueda (modo o k) con `evaluar` y las registré en MLflow
 - [ ] Mi dataset de respuestas tiene al menos 25 casos
 - [ ] Tengo scorers de código, `Guidelines` y un juez LLM
 - [ ] Comparé dos versiones del agente y expliqué qué cambió y por qué
@@ -147,7 +148,7 @@ sirven para comprobar que tus funciones dan lo mismo.
 
 ## Bitácora de versiones
 
-Vas a iterar: cambiar el prompt, una herramienta o la configuración del índice, y volver a evaluar. Databricks
+Vas a iterar: cambiar el prompt, una herramienta o la configuración de búsqueda, y volver a evaluar. Databricks
 guarda ese historial por ti, en el **Prompt Registry** y en las versiones del modelo en **Unity Catalog**. Lo que
 falta es contarlo. Copia esta tabla en tu README y agrega una fila por cada versión que registres:
 
@@ -205,7 +206,7 @@ baja de un umbral. Necesita credenciales de Databricks como secretos de GitHub, 
 | Tablas y herramientas | 15 | Herramientas útiles y bien descritas; una en Python; resultados correctos |
 | Agente | 15 | Elige bien sus herramientas, cita sus fuentes, usa Prompt Registry y memoria |
 | Despliegue | 5 | El endpoint responde con el agente registrado en Unity Catalog |
-| Evaluación | 20 | Recuperación (8): dos configuraciones del índice comparadas con las métricas. Respuestas (12): hechos verificables, scorers adecuados, dos versiones registradas y comparadas, la bitácora y una mejora explicada |
+| Evaluación | 20 | Recuperación (8): dos configuraciones de búsqueda comparadas con las métricas. Respuestas (12): hechos verificables, scorers adecuados, dos versiones registradas y comparadas, la bitácora y una mejora explicada |
 | App | 10 | Streaming, identidad del asesor, uso del modelo visible |
 | Seguridad | 15 | Guardrail funcionando, confirmación probada al aprobar y al rechazar, tabla del DASF |
 | Bundle, README y evidencias | 10 | Se despliega con el bundle; el README se entiende; las evidencias prueban cada pieza |
