@@ -30,7 +30,6 @@ Con esta plantilla construyes **el copiloto de Rutas del Sur**, una empresa de e
 | `app/` | La interfaz de chat (Databricks App) | Tú, con la UI que prefieras |
 | `notebooks/` | Notebooks delgados que llaman al código de `src/` | Tú (`00_setup` y `00_identidad` vienen listos) |
 | `datos/proyecto/` | Tablas y documentos de Rutas del Sur, tu caso (los carga `notebooks/00_setup`) | Vienen listos |
-| `datos/ejemplo_comercial_andes/` | Documentos y notebook de tablas del ejemplo de clase. Para seguir la clase completa, usa tu copia de [smartdata-comercial-andes-agent](https://github.com/yaliagap/smartdata-comercial-andes-agent) | Vienen listos: solo córrelo |
 | `datos/evaluacion/` | Tus preguntas de prueba (`.jsonl`), con una semilla de 15 casos | Tú, a partir de la semilla |
 | `docs/` | La guía del proyecto, tu arquitectura y tus decisiones | Tú (la guía viene lista) |
 | `evidencias/` | Capturas que prueban cada entrega | Tú |
@@ -67,7 +66,7 @@ El job `ingesta_documentos` hace lo que viste en las sesiones 8 a 10, en cinco t
 
 Para usarla:
 
-1. Los PDF de Rutas del Sur ya están en `datos/proyecto/documentos/`. Para cargar los del ejemplo de clase, despliega con `--var carpeta_datos=datos/ejemplo_comercial_andes`.
+1. Los PDF de Rutas del Sur ya están en `datos/proyecto/documentos/`.
 2. Completa los `TODO` de `databricks.yml`: catálogo y endpoint de AI Search.
 3. Despliega el bundle y corre el job `ingesta_documentos`.
 

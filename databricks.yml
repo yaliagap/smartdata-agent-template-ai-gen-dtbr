@@ -15,7 +15,7 @@ variables:
     description: Esquema de las tablas de la ingesta (bronze, silver, gold) y del índice
     default: conocimiento
   carpeta_datos:
-    description: "Carpeta del repositorio con los datos que se cargan: datos/proyecto (tu caso) o datos/ejemplo_comercial_andes (la clase)"
+    description: Carpeta del repositorio con los datos que se cargan
     default: datos/proyecto
   volumen:
     description: Volumen donde se copian los documentos de <carpeta_datos>/documentos
