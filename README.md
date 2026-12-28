@@ -41,7 +41,7 @@ pieza, así que coméntalos y deja claro qué hace cada paso.
 |---|---|
 | `00_setup` | **Viene listo:** crea las 7 tablas de Rutas del Sur en Unity Catalog. Córrelo primero |
 | `00_identidad` | **Viene listo:** crea la identidad del agente (proyecto de Lakebase, service principal, permisos y secret scope). Cambia los nombres marcados con `TODO` y córrelo una vez por workspace |
-| `01_ingesta` | Corre la ingesta de documentos y crea el índice |
+| `01_ingesta` | **Viene listo:** corre las cinco etapas de `src/ingesta/`. Pon tu catálogo y tu endpoint. Antes completa el `TODO` de `src/ingesta/04_indice` (crear el índice): es tu reto |
 | `02_herramientas` | Crea y prueba tus funciones de Unity Catalog: las herramientas del agente |
 | `03_despliegue` | Crea el model service del LLM, registra el prompt, prueba el agente, lo registra en Unity Catalog y lo despliega |
 | `04_evaluacion` | Mide la recuperación del índice y evalúa las respuestas del agente |

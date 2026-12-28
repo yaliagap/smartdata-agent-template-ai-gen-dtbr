@@ -39,7 +39,10 @@ Lo que se evalúa son tu repositorio y tus evidencias, no el workspace: usa el q
 Ocho piezas obligatorias. Cada una corresponde a una sesión del curso.
 
 1. **Ingesta e índice** (sesiones 8 a 10). Los 3 PDF en un volumen, las tablas bronze, silver y gold, y el índice
-   de AI Search sincronizado. El job `ingesta_documentos` ya viene listo: configúralo y córrelo.
+   de AI Search sincronizado. La ingesta ya viene lista en `src/ingesta/`, salvo la **creación del índice**: completa
+   el `TODO` de `src/ingesta/04_indice` con el SDK de AI Search. Después córrela de una de dos formas, con el mismo
+   código: el notebook `notebooks/01_ingesta` o el job `ingesta_documentos` del bundle (Deploy y ▶). Las dos valen;
+   el job es la forma de producción y es el que despliegas en la pieza 8.
 2. **Tablas y herramientas** (sesión 11). Las 7 tablas en Unity Catalog, con comentarios. Al menos **4 funciones de
    Unity Catalog** como herramientas, con descripciones claras; al menos **una en Python**.
 3. **El agente** (sesión 12). Un `ResponsesAgent` con `predict_stream`, que usa tus herramientas y el índice
@@ -67,7 +70,7 @@ cuando la termines: es lo mismo que voy a revisar.
 
 | Pieza | Puntos | Viene hecho | Tú haces | Evidencia |
 |---|---|---|---|---|
-| 1 · Ingesta e índice | 10 | El job `ingesta_documentos` (`src/ingesta/`, con pruebas) y los 3 PDF | Configurarlo, desplegarlo y correrlo; revisar que los chunks tengan sentido | `01_ingesta`, `s10_tablas_e_indice.png` |
+| 1 · Ingesta e índice | 10 | Las etapas de `src/ingesta/` (con pruebas), `01_ingesta`, el job y los 3 PDF | Crear el índice (`TODO` de `04_indice`), correr la ingesta y revisar que los chunks tengan sentido | `01_ingesta`, `s10_tablas_e_indice.png` |
 | 2 · Tablas y herramientas | 15 | Los 7 CSV y `notebooks/00_setup`, que crea las tablas | Correr `00_setup`; diseñar, crear y probar tus funciones de Unity Catalog | `02_herramientas`, `s11_herramientas.png` |
 | 3 · Agente | 15 | Nada: el copiloto de la clase ([smartdata-comercial-andes-agent](https://github.com/yaliagap/smartdata-comercial-andes-agent)) es tu referencia | Todo el agente | `src/agente/`, `s12_traza_agente.png` |
 | 4 · Despliegue | 5 | `notebooks/00_identidad`, que crea la identidad del agente y su secret scope | Poner tus nombres en `00_identidad` y correrlo; registrar el agente en Unity Catalog y desplegarlo | `03_despliegue`, `s12_identidad.png`, `s12_endpoint_listo.png` |
@@ -80,7 +83,8 @@ cuando la termines: es lo mismo que voy a revisar.
 
 **1 · Ingesta e índice**
 - [ ] Completé los `TODO` de `databricks.yml` (catálogo y endpoint de AI Search)
-- [ ] Desplegué el bundle y el job `ingesta_documentos` terminó bien
+- [ ] Completé el `TODO` de `src/ingesta/04_indice`: el índice se crea o se sincroniza con el SDK de AI Search
+- [ ] Corrí la ingesta con `notebooks/01_ingesta` o con el job `ingesta_documentos`, y terminó bien
 - [ ] El índice está sincronizado y una búsqueda de prueba devuelve la sección correcta
 
 **2 · Tablas y herramientas**
